@@ -59,9 +59,17 @@
     "Zthunworks"
   ],
   "dictionaries": [
-    "typescript",
+    "bash",
+    "companies",
+    "css",
+    "en_US",
+    "filetypes",
+    "fonts",
+    "html",
+    "misc",
     "node",
     "npm",
-    "en_US"
+    "softwareTerms",
+    "typescript"
   ]
 }
