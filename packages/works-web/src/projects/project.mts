@@ -1,4 +1,3 @@
-import type { IZAvatarDescriptor } from "@zthun/fashion-boutique";
 import { isTagged, ZTag } from "@zthun/helpful-reflection";
 
 /**
@@ -86,28 +85,22 @@ export interface IZProject {
   technology: ZProjectTechnology;
 
   /**
-   * The avatar for the project.
-   */
-  avatar?: IZAvatarDescriptor;
-
-  /**
    * The source code for the project.
    */
   source?: string;
 }
 
+/**
+ * A builder for an IZProject.
+ */
 export class ZProjectBuilder {
-  private _project: IZProject;
-
-  public constructor() {
-    this._project = {
-      _id: "",
-      name: "",
-      description: "",
-      kind: ZProjectKind.Other,
-      technology: ZProjectTechnology.Other,
-    };
-  }
+  private _project: IZProject = {
+    _id: "",
+    name: "",
+    description: "",
+    kind: ZProjectKind.Other,
+    technology: ZProjectTechnology.Other,
+  };
 
   public id(id: string): this {
     this._project._id = id;
@@ -143,23 +136,8 @@ export class ZProjectBuilder {
   public node = this.technology.bind(this, ZProjectTechnology.Node);
   public dotnet = this.technology.bind(this, ZProjectTechnology.DotNet);
 
-  public avatar(avatar: IZAvatarDescriptor): this {
-    this._project.avatar = avatar;
-    return this;
-  }
-
   public source(source: string): this {
     this._project.source = source;
-    return this;
-  }
-
-  public assign(other: Partial<IZProject>) {
-    this._project = { ...this._project, ...other };
-    return this;
-  }
-
-  public copy(other: IZProject) {
-    this._project = { ...other };
     return this;
   }
 
@@ -168,6 +146,9 @@ export class ZProjectBuilder {
   }
 }
 
+/**
+ * A tag that specifies the known projects that are to be showcased.
+ */
 const KnownProject = "known-project";
 
 /**
@@ -197,7 +178,7 @@ export class ZProjectKnown {
   @ZTag(KnownProject)
   public static janitor() {
     return new ZProjectBuilder()
-      .id("zthunworks-projects-janitor")
+      .id("janitor")
       .name("Janitor")
       .description(
         "Shared Linting, formatting, and build configurations. " +
@@ -210,6 +191,23 @@ export class ZProjectKnown {
   }
 
   /**
+   * https://github.com/zthun/trilean
+   *
+   * @returns
+   *        The project for Trilean.
+   */
+  @ZTag(KnownProject)
+  public static trilean() {
+    return new ZProjectBuilder()
+      .id("trilean")
+      .name("Trilean")
+      .library()
+      .node()
+      .source("https://github.com/zthun/trilean")
+      .build();
+  }
+
+  /**
    * https://github.com/zthun/cirque
    *
    * @returns
@@ -218,12 +216,148 @@ export class ZProjectKnown {
   @ZTag(KnownProject)
   public static circus() {
     return new ZProjectBuilder()
-      .id("zthunworks-projects-circus")
+      .id("circus")
       .name("Circus")
       .description("My frontend testing framework for unit and e2e tests")
       .library()
       .node()
       .source("https://github.com/zthun/cirque")
+      .build();
+  }
+
+  /**
+   * https://github.com/zthun/helpful
+   *
+   * @returns
+   *      The project for Helpful.
+   */
+  @ZTag(KnownProject)
+  public static helpful() {
+    return new ZProjectBuilder()
+      .id("helpful")
+      .name("Helpful")
+      .library()
+      .node()
+      .source("https://github.com/zthun/helpful")
+      .build();
+  }
+
+  /**
+   * https://github.com/zthun/webigail
+   *
+   * @returns
+   *      The project for Webigail.
+   */
+  @ZTag(KnownProject)
+  public static webigail() {
+    return new ZProjectBuilder()
+      .id("webigail")
+      .name("Webigail")
+      .library()
+      .node()
+      .source("https://github.com/zthun/webigail")
+      .build();
+  }
+
+  /**
+   * https://github.com/zthun/lumberjacky
+   *
+   * @returns
+   *      The project for Lumberjacky.
+   */
+  @ZTag(KnownProject)
+  public static lumberjacky() {
+    return new ZProjectBuilder()
+      .id("lumberjacky")
+      .name("Lumberjacky")
+      .library()
+      .node()
+      .source("https://github.com/zthun/lumberjacky")
+      .build();
+  }
+
+  /**
+   * https://github.com/zthun/dalmart
+   *
+   * @returns
+   *      The project for Dalmart.
+   */
+  @ZTag(KnownProject)
+  public static dalmart() {
+    return new ZProjectBuilder()
+      .id("dalmart")
+      .name("Dalmart")
+      .library()
+      .node()
+      .source("https://github.com/zthun/dalmart")
+      .build();
+  }
+
+  /**
+   * https://github.com/zthun/crumbtrail
+   *
+   * @returns
+   *      The project for Crumbtrail.
+   */
+  @ZTag(KnownProject)
+  public static crumbtrail() {
+    return new ZProjectBuilder()
+      .id("crumbtrail")
+      .name("Crumbtrail")
+      .library()
+      .node()
+      .source("https://github.com/zthun/crumbtrail")
+      .build();
+  }
+
+  /**
+   * https://github.com/zthun/fashion
+   *
+   * @returns
+   *      The project for Fashion.
+   */
+  @ZTag(KnownProject)
+  public static fashion() {
+    return new ZProjectBuilder()
+      .id("fashion")
+      .name("Fashion")
+      .library()
+      .node()
+      .source("https://github.com/zthun/fashion")
+      .build();
+  }
+
+  /**
+   * https://github.com/zthun/bouncer
+   *
+   * @returns
+   *      The project for Bouncer.
+   */
+  @ZTag(KnownProject)
+  public static bouncer() {
+    return new ZProjectBuilder()
+      .id("bouncer")
+      .name("Bouncer")
+      .console()
+      .node()
+      .source("https://github.com/zthun/bouncer")
+      .build();
+  }
+
+  /**
+   * https://github.com/zthun/pokedexii
+   *
+   * @returns
+   *      The project for Pokedexii.
+   */
+  @ZTag(KnownProject)
+  public static pokedexii() {
+    return new ZProjectBuilder()
+      .id("pokedexii")
+      .name("Pokedexii")
+      .web()
+      .node()
+      .source("https://github.com/zthun/pokedexii")
       .build();
   }
 }
