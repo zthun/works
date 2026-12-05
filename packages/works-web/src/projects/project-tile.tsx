@@ -1,17 +1,15 @@
 import {
   type IZComponentValueReadonly,
-  ZAvatar,
-  ZAvatarImageBuilder,
   ZCaption,
   ZContentTitle,
   ZH5,
+  ZImage,
   ZParagraph,
   ZStack,
   ZTile,
 } from "@zthun/fashion-boutique";
 import { ZSizeFixed } from "@zthun/fashion-tailor";
 import { firstDefined, ZOrientation } from "@zthun/helpful-fn";
-import { useMemo } from "react";
 
 import {
   type IZProject,
@@ -37,27 +35,11 @@ export const ZKindDisplayMap: Record<ZProjectKind, string> = {
 
 export interface IZProjectTile extends IZComponentValueReadonly<IZProject> {}
 
-export function ZProjectTile({ value: _value }: IZProjectTile) {
-  const value = useMemo(
-    () => firstDefined(ZProjectBuilder.empty(), _value),
-    [_value],
+export function ZProjectTile({ value }: IZProjectTile) {
+  const { _id, kind, description, technology, name, source } = firstDefined(
+    ZProjectBuilder.empty(),
+    value,
   );
-
-  const { _id, kind, description, technology, name, source } = value;
-
-  const avatar = new ZAvatarImageBuilder()
-    .src(`/images/project/${_id}.png`)
-    .build();
-
-  const _kindAvatar = new ZAvatarImageBuilder()
-    .src(`/images/project-kind/${kind}.png`)
-    .build();
-  const _kindName = ZKindDisplayMap[kind];
-
-  const _technologyAvatar = new ZAvatarImageBuilder()
-    .src(`/images/project-technology/${technology}.png`)
-    .build();
-  const _technologyName = ZTechnologyDisplayMap[technology];
 
   return (
     <ZTile
@@ -69,10 +51,10 @@ export function ZProjectTile({ value: _value }: IZProjectTile) {
       <ZStack gap={ZSizeFixed.Small}>
         <ZContentTitle
           avatar={
-            <ZAvatar
-              value={avatar}
+            <ZImage
               width={ZSizeFixed.Medium}
               height={ZSizeFixed.Medium}
+              src={`/images/project/${_id}.png`}
             />
           }
           heading={<ZH5 compact>{name}</ZH5>}
@@ -83,12 +65,12 @@ export function ZProjectTile({ value: _value }: IZProjectTile) {
           gap={ZSizeFixed.ExtraSmall}
           align={{ items: "center" }}
         >
-          <ZAvatar
-            value={_technologyAvatar}
+          <ZImage
             width={ZSizeFixed.Small}
             height={ZSizeFixed.Small}
+            src={`/images/project-technology/${technology}.png`}
           />
-          <ZCaption compact>{_technologyName}</ZCaption>
+          <ZCaption compact>{ZTechnologyDisplayMap[technology]}</ZCaption>
         </ZStack>
 
         <ZStack
@@ -96,12 +78,12 @@ export function ZProjectTile({ value: _value }: IZProjectTile) {
           gap={ZSizeFixed.ExtraSmall}
           align={{ items: "center" }}
         >
-          <ZAvatar
-            value={_kindAvatar}
+          <ZImage
             width={ZSizeFixed.Small}
             height={ZSizeFixed.Small}
+            src={`/images/project-kind/${kind}.png`}
           />
-          <ZCaption compact>{_kindName}</ZCaption>
+          <ZCaption compact>{ZKindDisplayMap[kind]}</ZCaption>
         </ZStack>
 
         <ZParagraph compact>{description}</ZParagraph>
