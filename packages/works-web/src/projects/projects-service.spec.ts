@@ -1,7 +1,7 @@
 import { ZDataRequestBuilder } from "@zthun/helpful-query";
 import { describe, expect, it } from "vitest";
 
-import { ZProjectKnown } from "./project-known.mjs";
+import { ZProjectKnown } from "./project.mjs";
 import { ZProjectsService } from "./projects-service.mjs";
 
 describe("ZProjectsService", () => {

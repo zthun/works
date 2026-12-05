@@ -94,6 +94,10 @@ export interface IZProject {
  * A builder for an IZProject.
  */
 export class ZProjectBuilder {
+  public static empty() {
+    return new ZProjectBuilder().build();
+  }
+
   private _project: IZProject = {
     _id: "",
     name: "",
