@@ -16,8 +16,8 @@ import { ZSizeFixed } from "@zthun/fashion-tailor";
 import { firstDefined, ZOrientation } from "@zthun/helpful-fn";
 
 import { ZRouteProjects } from "../app/site-map.js";
-import type { IZProject } from "../project/project.mjs";
-import { ZProjectKind, ZProjectTechnology } from "../project/project.mjs";
+import type { IZProject } from "./project.mjs";
+import { ZProjectKind, ZProjectTechnology } from "./project.mjs";
 import { useProjectsService } from "./projects-service.mjs";
 
 export const ZTechnologyDisplayMap: Record<ZProjectTechnology, string> = {

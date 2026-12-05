@@ -6,7 +6,7 @@ import {
 } from "@zthun/helpful-query";
 import { createContext, use } from "react";
 
-import { type IZProject, ZProjectKnown } from "../project/project.mjs";
+import { type IZProject, ZProjectKnown } from "./project.mjs";
 
 /**
  * A service that retrieves all known projects.
