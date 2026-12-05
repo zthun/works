@@ -2,12 +2,11 @@ import { ZCircusBy } from "@zthun/cirque";
 import { ZCircusSetupRenderer } from "@zthun/cirque-du-react";
 import { ZDataRequestBuilder, ZDataSourceStatic } from "@zthun/helpful-query";
 import { ZWindowServiceContext } from "@zthun/helpful-react";
-import type { IZProject } from "@zthun/works-portfolio";
-import { ZProjectBuilder } from "@zthun/works-portfolio";
 import type { Mocked } from "vitest";
 import { beforeEach, describe, expect, it } from "vitest";
 import { mock } from "vitest-mock-extended";
 
+import { type IZProject, ZProjectBuilder } from "../project/project.mjs";
 import { ZProjectsPageComponentModel } from "./projects-page.cm.mjs";
 import { ZProjectsPage } from "./projects-page.js";
 import type { IZProjectsService } from "./projects-service.mjs";
