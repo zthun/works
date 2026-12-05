@@ -205,6 +205,11 @@ export class ZProjectKnown {
     return new ZProjectBuilder()
       .id("trilean")
       .name("Trilean")
+      .description(
+        "Trilean adds a third state to true and false in JavaScript and TypeScript. " +
+          "Use it to represent values that can be indeterminate, such as a partially " +
+          "checked checkbox.",
+      )
       .library()
       .node()
       .source("https://github.com/zthun/trilean")
@@ -240,6 +245,11 @@ export class ZProjectKnown {
     return new ZProjectBuilder()
       .id("helpful")
       .name("Helpful")
+      .description(
+        "Helpful collects reusable JavaScript and TypeScript utilities for everyday " +
+          "tasks like filtering data, validating inputs, and managing state in React. " +
+          "It saves you from writing the same helpers across projects.",
+      )
       .library()
       .node()
       .source("https://github.com/zthun/helpful")
@@ -257,6 +267,10 @@ export class ZProjectKnown {
     return new ZProjectBuilder()
       .id("webigail")
       .name("Webigail")
+      .description(
+        "Webigail helps TypeScript apps build URLs and call HTTP and REST APIs. You can " +
+          "swap in an in-memory client to test requests without contacting a live server.",
+      )
       .library()
       .node()
       .source("https://github.com/zthun/webigail")
@@ -274,6 +288,11 @@ export class ZProjectKnown {
     return new ZProjectBuilder()
       .id("lumberjacky")
       .name("Lumberjacky")
+      .description(
+        "Lumberjacky gives browser and server code a shared way to write logs. You can " +
+          "send the same log entries to the console, NestJS, Sentry, or multiple " +
+          "destinations.",
+      )
       .library()
       .node()
       .source("https://github.com/zthun/lumberjacky")
@@ -291,6 +310,11 @@ export class ZProjectKnown {
     return new ZProjectBuilder()
       .id("dalmart")
       .name("Dalmart")
+      .description(
+        "Dalmart gives TypeScript apps a common way to work with document and key-value " +
+          "databases. You can write your data access code against shared interfaces and " +
+          "choose an adapter for storage such as MongoDB or Redis.",
+      )
       .library()
       .node()
       .source("https://github.com/zthun/dalmart")
@@ -308,6 +332,10 @@ export class ZProjectKnown {
     return new ZProjectBuilder()
       .id("crumbtrail")
       .name("Crumbtrail")
+      .description(
+        "Crumbtrail helps Node.js apps find, read, and write files and watch directories " +
+          "for changes. You can replace the file system in tests without touching files on disk.",
+      )
       .library()
       .node()
       .source("https://github.com/zthun/crumbtrail")
@@ -325,6 +353,11 @@ export class ZProjectKnown {
     return new ZProjectBuilder()
       .id("fashion")
       .name("Fashion")
+      .description(
+        "Fashion helps you build React interfaces with reusable components, responsive " +
+          "layouts, and consistent spacing. You can build a custom theme or start with " +
+          "the included dark theme.",
+      )
       .library()
       .node()
       .source("https://github.com/zthun/fashion")
@@ -342,6 +375,11 @@ export class ZProjectKnown {
     return new ZProjectBuilder()
       .id("bouncer")
       .name("Bouncer")
+      .description(
+        "Bouncer is a configurable reverse proxy that gives your local development " +
+          "services a single entry point. It routes requests to the right service " +
+          "based on the hostname and path.",
+      )
       .console()
       .node()
       .source("https://github.com/zthun/bouncer")
@@ -359,6 +397,11 @@ export class ZProjectKnown {
     return new ZProjectBuilder()
       .id("pokedexii")
       .name("Pokedexii")
+      .description(
+        "Pokedexii is a Pokémon encyclopedia you can host yourself. Look up species " +
+          "and their varieties, see how types fare against each other, and explore " +
+          "evolution chains.",
+      )
       .web()
       .node()
       .source("https://github.com/zthun/pokedexii")
