@@ -1,17 +1,23 @@
 ---
 name: update-works-projects
 description: >
-  Update the list of known projects to showcase them on the projects page.
+  Write project descriptions and create icons for the Zthunworks Projects page.
 ---
 
 # Update works projects
 
-In the packages/works-web/src/projects/project.mts file, you'll find a class called ZProjectKnown which constructs a list of all the projects  that should be showcased in this application.  Your scope is to generate a friendly description and avatar for the project.
+Find the requested entry in `ZProjectKnown` in 
+`packages/works-web/src/projects/project.mts` by its supplied ID or name. 
+Keep edits to the description and icon, preserving the supplied ID, name, 
+kind, and technology.
 
-## Instructions
-
-1. Look for any projects with a @ZTag attribute.
-1. The github repository link should exist in the comment of the static method somewhere.  
-1. Lookup that github's readme and create a summary description of what the project is if one is not already set.  If you see a .description
-   setter already, feel free to update the description if the description is not accurate.
-1. Generate an icon for the project based on your understand and place the icon in packages/works-web/public/images/project
+1. Use the repository URL in the method comment or `.source(...)` to read
+   the root README. Use it to write one short, plain-language paragraph
+   explaining what the project does and what it helps people do. Put it in
+   `.description(...)`. Keep an existing description if it already meets
+   that standard, unless the user asks for a rewrite.
+2. Save one square PNG to
+   `packages/works-web/public/images/project/<id>.png`. Reuse a suitable
+   icon already at that path. Otherwise, generate one simple icon that
+   reflects the project's purpose and is legible at avatar size. The png 
+   should be 128 x 128 pixels wide.
