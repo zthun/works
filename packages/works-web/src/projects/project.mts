@@ -185,8 +185,9 @@ export class ZProjectKnown {
       .id("janitor")
       .name("Janitor")
       .description(
-        "Shared Linting, formatting, and build configurations. " +
-          "I use this to keep codebases clean, consistent, and easy to setup",
+        "Janitor provides shared presets for linting, formatting, TypeScript, " +
+          "and Vite builds and tests. Use them to set up new projects quickly " +
+          "and keep settings consistent across codebases.",
       )
       .library()
       .node()
@@ -227,7 +228,11 @@ export class ZProjectKnown {
     return new ZProjectBuilder()
       .id("circus")
       .name("Circus")
-      .description("My frontend testing framework for unit and e2e tests")
+      .description(
+        "Circus is a frontend testing framework that lets you define " +
+          "how to interact with a UI component once and reuse those " +
+          "interactions in both unit and end-to-end tests.",
+      )
       .library()
       .node()
       .source("https://github.com/zthun/cirque")
