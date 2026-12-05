@@ -4,10 +4,8 @@ import {
   ZCaption,
   ZCard,
   ZContentTitle,
-  ZFlex,
   ZGridView,
-  ZH3,
-  ZLabel,
+  ZH5,
   ZParagraph,
   ZStack,
   ZTile,
@@ -38,15 +36,12 @@ export const ZKindDisplayMap: Record<ZProjectKind, string> = {
 export function ZProjectsPage() {
   const projects = useProjectsService();
 
-  const renderProjectKeyValuePair = (heading: string, value: string) => (
-    <ZStack gap={ZSizeFixed.ExtraSmall}>
-      <ZLabel>{heading}</ZLabel>
-      <ZCaption compact>{value}</ZCaption>
-    </ZStack>
-  );
-
   const renderProjectTile = (project: IZProject) => {
-    const { _id, avatar, kind, technology, name, source } = project;
+    const { _id, kind, technology, name, source } = project;
+
+    const avatar = new ZAvatarImageBuilder()
+      .src(`/images/project/${_id}.png`)
+      .build();
 
     const _kindAvatar = new ZAvatarImageBuilder()
       .src(`/images/project-kind/${kind}.png`)
@@ -65,27 +60,42 @@ export function ZProjectsPage() {
         name={_id}
         onActivate={() => globalThis.open(firstDefined("#", source), "_blank")}
       >
-        <ZStack gap={ZSizeFixed.Medium}>
+        <ZStack gap={ZSizeFixed.Small}>
+          <ZContentTitle
+            avatar={
+              <ZAvatar
+                value={avatar}
+                width={ZSizeFixed.Medium}
+                height={ZSizeFixed.Medium}
+              />
+            }
+            heading={<ZH5 compact>{name}</ZH5>}
+          />
+
           <ZStack
             orientation={ZOrientation.Horizontal}
+            gap={ZSizeFixed.ExtraSmall}
             align={{ items: "center" }}
-            justify={{ content: "space-between" }}
           >
-            <ZFlex grow={1}>
-              <ZContentTitle
-                avatar={<ZAvatar value={avatar} />}
-                heading={<ZH3 compact>{name}</ZH3>}
-              />
-            </ZFlex>
+            <ZAvatar
+              value={_technologyAvatar}
+              width={ZSizeFixed.Small}
+              height={ZSizeFixed.Small}
+            />
+            <ZCaption compact>{_technologyName}</ZCaption>
+          </ZStack>
 
-            <ZStack
-              orientation={ZOrientation.Horizontal}
-              gap={ZSizeFixed.ExtraSmall}
-              align={{ items: "center" }}
-            >
-              <ZAvatar value={_technologyAvatar} />
-              <ZCaption compact>{_technologyName}</ZCaption>
-            </ZStack>
+          <ZStack
+            orientation={ZOrientation.Horizontal}
+            gap={ZSizeFixed.ExtraSmall}
+            align={{ items: "center" }}
+          >
+            <ZAvatar
+              value={_kindAvatar}
+              width={ZSizeFixed.Small}
+              height={ZSizeFixed.Small}
+            />
+            <ZCaption compact>{_kindName}</ZCaption>
           </ZStack>
 
           <ZParagraph compact>{project.description}</ZParagraph>
