@@ -1,13 +1,16 @@
 import {
   ZAvatarFontAwesomeBuilder,
+  ZAvatarImageBuilder,
   ZRouteBuilder,
 } from "@zthun/fashion-boutique";
 
+const ImageAboutMe = "/images/site-map/about-me.png";
+
 export const ZRouteAboutMe = new ZRouteBuilder()
   .path("/about-me")
-  .avatar(new ZAvatarFontAwesomeBuilder().name("circle-info").build())
+  .avatar(new ZAvatarImageBuilder().src(ImageAboutMe).build())
   .name("About Me")
-  .description("About me and who I am")
+  .description("Make codebases better, not bigger")
   .build();
 
 export const ZRouteProjects = new ZRouteBuilder()
