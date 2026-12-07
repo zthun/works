@@ -3512,21 +3512,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@zthun/fashion-boutique@npm:^15.1.0":
-  version: 15.1.0
-  resolution: "@zthun/fashion-boutique@npm:15.1.0"
+"@zthun/fashion-boutique@npm:^15.2.0":
+  version: 15.2.0
+  resolution: "@zthun/fashion-boutique@npm:15.2.0"
   dependencies:
     "@emotion/css": "npm:^11.13.5"
     "@emotion/serialize": "npm:^1.3.3"
     "@emotion/sheet": "npm:^1.4.0"
     "@zthun/cirque": "npm:^7.2.17"
-    "@zthun/fashion-tailor": "npm:^15.1.0"
-    "@zthun/fashion-theme": "npm:^15.1.0"
+    "@zthun/fashion-tailor": "npm:^15.2.0"
+    "@zthun/fashion-theme": "npm:^15.2.0"
     "@zthun/helpful-fn": "npm:^11.0.1"
     "@zthun/helpful-query": "npm:^11.0.1"
     "@zthun/helpful-react": "npm:^11.0.1"
-    "@zthun/webigail-http": "npm:^5.1.1"
-    "@zthun/webigail-url": "npm:^5.1.1"
+    "@zthun/webigail-http": "npm:^5.2.0"
+    "@zthun/webigail-url": "npm:^5.2.0"
     csstype: "npm:^3.2.4"
     history: "npm:^5.3.0"
     lodash-es: "npm:^4.18.1"
@@ -3535,37 +3535,37 @@ __metadata:
   peerDependencies:
     react: ^19
     react-dom: ^19
-  checksum: 10/2c7bda38e9b56b36a850d186d76234b6fbbcb7331b4e9f395e9b8bc841d00f9e5734e793fae42a07585f7a5d72f8123d51e5567153f8a51c2c23524e04c318b2
+  checksum: 10/114ea1b13b614de7991245decc2bf42d2eb0a982a0c3ec65e31641d2a7e4ea4608f2bf6f33e3c7e2d0d992d9671b66a654bad850567b44000b8f0988873614a0
   languageName: node
   linkType: hard
 
-"@zthun/fashion-tailor@npm:^15.1.0":
-  version: 15.1.0
-  resolution: "@zthun/fashion-tailor@npm:15.1.0"
+"@zthun/fashion-tailor@npm:^15.2.0":
+  version: 15.2.0
+  resolution: "@zthun/fashion-tailor@npm:15.2.0"
   dependencies:
     "@zthun/helpful-fn": "npm:^11.0.1"
     lodash-es: "npm:^4.18.1"
-  checksum: 10/43ff588f28233af0725024d38ad1843cdb315d327f01c07d187b53c0baf9fe759b864855a5c06620453777a2a3a76c081c9720f08536a187b7f7e2d923d7f135
+  checksum: 10/131e1da46a5ef9492228458327f571eeb71b7385a0408a75b18f7f4fd06ecfb4f83daaf740bc95c75ed8113afc3872c518cd5623ca0453e039df711f329d2d22
   languageName: node
   linkType: hard
 
-"@zthun/fashion-theme-dark@npm:^15.1.0":
-  version: 15.1.0
-  resolution: "@zthun/fashion-theme-dark@npm:15.1.0"
+"@zthun/fashion-theme-dark@npm:^15.2.0":
+  version: 15.2.0
+  resolution: "@zthun/fashion-theme-dark@npm:15.2.0"
   dependencies:
-    "@zthun/fashion-theme": "npm:^15.1.0"
-  checksum: 10/3cc47f25202cb4a5bf1f173f75d07a70e9a95c0a6c63946d15f496066790e4679cf10ff04f68f3a7f07b018d4406832d055cc2783f611b1368d8fd130c57fff2
+    "@zthun/fashion-theme": "npm:^15.2.0"
+  checksum: 10/56d6f6f1c02123487a4ea32145e77e4015383cff851fac19927a478bbbfb16224092867849f28433aa15685cf6b3a09e187906749254c001fffa5bd06daeddbb
   languageName: node
   linkType: hard
 
-"@zthun/fashion-theme@npm:^15.1.0":
-  version: 15.1.0
-  resolution: "@zthun/fashion-theme@npm:15.1.0"
+"@zthun/fashion-theme@npm:^15.2.0":
+  version: 15.2.0
+  resolution: "@zthun/fashion-theme@npm:15.2.0"
   dependencies:
     "@zthun/helpful-fn": "npm:^11.0.1"
     csstype: "npm:^3.2.4"
     lodash-es: "npm:^4.18.1"
-  checksum: 10/e8c5ef2ae54d71822364eca290c7aae4ada36766973281c73594ee9d4d2120326ea1ef6982246c36f3ac9856df48e46f88cd58d10be6d4ed75a3870987bc55f5
+  checksum: 10/3fb6803be419a8e9ceb840edcbb47b893301823bcaad7a8d6011c932eeceba3b5d49f76f6642424d5a1e6a4223250122432ea6dfbcc3e6880873f60489692e55
   languageName: node
   linkType: hard
 
@@ -3687,25 +3687,25 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@zthun/webigail-http@npm:^5.1.1":
-  version: 5.1.1
-  resolution: "@zthun/webigail-http@npm:5.1.1"
+"@zthun/webigail-http@npm:^5.2.0":
+  version: 5.2.0
+  resolution: "@zthun/webigail-http@npm:5.2.0"
   dependencies:
     "@zthun/helpful-fn": "npm:^11.0.1"
-    "@zthun/webigail-url": "npm:^5.1.1"
+    "@zthun/webigail-url": "npm:^5.2.0"
     cross-fetch: "npm:^4.1.0"
     lodash-es: "npm:^4.18.1"
-  checksum: 10/8d590a1b944c5a0a2b4b19d8d433f77ca047e55ddd9ac5ae545f7208a75a3b86400e58c09a0e7ae2ab4d2d43ca74bd26fa1b09a2d6c7bd73aaf6472de58ec7c1
+  checksum: 10/5557514a04864a272413ee5f6b7c1d648fea49d5220ba6077a885cb800107274493003554e36f652ee2e00e7933ba8b83fbdcf80cedc3fa4d89b6b40a218cbad
   languageName: node
   linkType: hard
 
-"@zthun/webigail-url@npm:^5.1.1":
-  version: 5.1.1
-  resolution: "@zthun/webigail-url@npm:5.1.1"
+"@zthun/webigail-url@npm:^5.2.0":
+  version: 5.2.0
+  resolution: "@zthun/webigail-url@npm:5.2.0"
   dependencies:
     lodash-es: "npm:^4.18.1"
     url-parse: "npm:^1.5.10"
-  checksum: 10/aa9158de9c508fb88e1570f513223518b39bace62cf917587ab54930624a09d0a692eb267b4470f9e84158979e5b37a8ba49ef01fee2e519cb125f56187d0b64
+  checksum: 10/cde440a4b894814cd0750863f2ef444929836cc932809e80ee13a6505d1f7dc4a7a16a38986008666fbd30e946498bf32b44795275abf635369dc23a8f2d2fb7
   languageName: node
   linkType: hard
 
@@ -3716,18 +3716,18 @@ __metadata:
     "@zthun/cirque": "npm:^7.2.17"
     "@zthun/cirque-du-react": "npm:^7.2.17"
     "@zthun/cirque-du-selenium": "npm:^7.2.17"
-    "@zthun/fashion-boutique": "npm:^15.1.0"
-    "@zthun/fashion-tailor": "npm:^15.1.0"
-    "@zthun/fashion-theme": "npm:^15.1.0"
-    "@zthun/fashion-theme-dark": "npm:^15.1.0"
+    "@zthun/fashion-boutique": "npm:^15.2.0"
+    "@zthun/fashion-tailor": "npm:^15.2.0"
+    "@zthun/fashion-theme": "npm:^15.2.0"
+    "@zthun/fashion-theme-dark": "npm:^15.2.0"
     "@zthun/helpful-fn": "npm:^11.0.1"
     "@zthun/helpful-query": "npm:^11.0.1"
     "@zthun/helpful-react": "npm:^11.0.1"
     "@zthun/helpful-reflection": "npm:^11.0.1"
     "@zthun/janitor-ts-config": "npm:^21.2.8"
     "@zthun/janitor-vite": "npm:^21.2.9"
-    "@zthun/webigail-http": "npm:^5.1.1"
-    "@zthun/webigail-url": "npm:^5.1.1"
+    "@zthun/webigail-http": "npm:^5.2.0"
+    "@zthun/webigail-url": "npm:^5.2.0"
     lodash: "npm:^4.18.1"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
