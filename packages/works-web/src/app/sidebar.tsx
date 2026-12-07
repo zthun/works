@@ -23,7 +23,6 @@ export function ZWorksSidebar() {
           <ZImage
             src="/images/svg/works.svg"
             width={ZSizeFixed.Small}
-
             fit="scale-down"
           />
         }

@@ -1,10 +1,8 @@
-import {
-  ZAvatarFontAwesomeBuilder,
-  ZAvatarImageBuilder,
-  ZRouteBuilder,
-} from "@zthun/fashion-boutique";
+import { ZAvatarImageBuilder, ZRouteBuilder } from "@zthun/fashion-boutique";
 
 const ImageAboutMe = "/images/site-map/about-me.png";
+const ImageProjects = "/images/site-map/projects.png";
+const ImageWorkHistory = "/images/site-map/work-history.png";
 
 export const ZRouteAboutMe = new ZRouteBuilder()
   .path("/about-me")
@@ -15,14 +13,14 @@ export const ZRouteAboutMe = new ZRouteBuilder()
 
 export const ZRouteProjects = new ZRouteBuilder()
   .path("/projects")
-  .avatar(new ZAvatarFontAwesomeBuilder().name("diagram-project").build())
+  .avatar(new ZAvatarImageBuilder().src(ImageProjects).build())
   .name("Projects")
   .description("Projects I worked on")
   .build();
 
 export const ZRouteWorkHistory = new ZRouteBuilder()
   .path("work-history")
-  .avatar(new ZAvatarFontAwesomeBuilder().name("briefcase").build())
+  .avatar(new ZAvatarImageBuilder().src(ImageWorkHistory).build())
   .name("Work History")
   .description("My Work History")
   .build();
