@@ -44,9 +44,7 @@ export function ZAboutMePage() {
           </div>
 
           <div>
-            <ZParagraph>
-              My name is Anthony; I am known as Zthun online.
-            </ZParagraph>
+            <ZParagraph>My name is Anthony Bonta.</ZParagraph>
 
             <ZParagraph>
               I am a software engineer with 20 years of hands-on experience
