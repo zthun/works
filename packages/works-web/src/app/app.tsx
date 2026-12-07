@@ -1,5 +1,6 @@
 import { ZExplorer, ZOutlet, ZStyled } from "@zthun/fashion-boutique";
 
+import { ZWorksHeader } from "./header.js";
 import { ZWorksSidebar } from "./sidebar.js";
 
 /**
@@ -11,7 +12,7 @@ import { ZWorksSidebar } from "./sidebar.js";
 export function ZWorksApp() {
   return (
     <ZStyled className="ZWorksApp-root">
-      <ZExplorer sidebar={<ZWorksSidebar />}>
+      <ZExplorer sidebar={<ZWorksSidebar />} heading={<ZWorksHeader />}>
         <ZOutlet />
       </ZExplorer>
     </ZStyled>
