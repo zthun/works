@@ -33,11 +33,6 @@ RUN --mount=type=secret,id=GIT_CREDENTIALS,dst=/root/.git-credentials npx lerna 
 RUN --mount=type=secret,id=NPM_ID_TOKEN,env=NPM_ID_TOKEN,required=true \
     CIRCLECI=true npx lerna publish from-package --yes
 
-FROM node:lts-alpine as works-api
-RUN npm install -g @zthun/works-api
-EXPOSE 3000
-CMD ["zthun-works-api"]
-
 FROM node:lts-alpine as works-web-install
 RUN npm install -g @zthun/works-web
 
