@@ -12,7 +12,7 @@ import {
 } from "@zthun/fashion-boutique";
 import { ZSizeFixed, ZSizeVaried } from "@zthun/fashion-tailor";
 
-import { ZRouteAboutMe } from "../app/site-map.js";
+import { UrlLinkedIn, ZRouteAboutMe } from "../app/site-map.js";
 
 export function ZAboutMePage() {
   const { secondary } = useFashionTheme();
@@ -71,7 +71,41 @@ export function ZAboutMePage() {
         </ZGrid>
       </ZCard>
 
-      <ZGrid columns={{ xl: "1fr 1fr", sm: "1fr" }} gap={ZSizeFixed.Large}>
+      <ZGrid columns={{ xl: "1fr 1fr", md: "1fr" }} gap={ZSizeFixed.Large}>
+        <ZCard
+          className="ZAboutMePage-contact"
+          TitleProps={{
+            heading: "Contact",
+            subHeading: "Reach out",
+            avatar: (
+              <ZImage
+                src="/images/about/contact.png"
+                width={ZSizeFixed.Medium}
+              />
+            ),
+          }}
+        >
+          <ZGrid
+            columns={{ xl: "auto 1fr", sm: "1fr" }}
+            align={{ items: "center" }}
+          >
+            <ZImage src="/images/about/linkedin.png" />
+            <ZStack gap={ZSizeFixed.ExtraSmall}>
+              <ZLink
+                href={UrlLinkedIn}
+                target="_blank"
+                label={<ZSubtitle compact>LinkedIn</ZSubtitle>}
+                fashion={secondary}
+              />
+              <ZCaption compact>
+                LinkedIn is the best way to reach me about
+              </ZCaption>
+              <ZCaption compact>
+                job opportunities and other career inquiries.
+              </ZCaption>
+            </ZStack>
+          </ZGrid>
+        </ZCard>
         <ZCard
           className="ZAboutMePage-education"
           TitleProps={{

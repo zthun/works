@@ -6,10 +6,8 @@ import {
 } from "@zthun/fashion-boutique";
 import { ZSizeFixed } from "@zthun/fashion-tailor";
 import { ZOrientation } from "@zthun/helpful-fn";
-import { ZUrlBuilder } from "@zthun/webigail-url";
 
-const Github = new ZUrlBuilder().github("zthun").build();
-const LinkedIn = new ZUrlBuilder().linkedIn("anthony-bonta").build();
+import { UrlGithub, UrlLinkedIn } from "./site-map.js";
 
 export function ZWorksHeader() {
   const { opposite } = useFashionTheme();
@@ -21,7 +19,7 @@ export function ZWorksHeader() {
       gap={ZSizeFixed.Small}
     >
       <ZLink
-        href={Github}
+        href={UrlGithub}
         name="github"
         target="_blank"
         label={
@@ -34,7 +32,7 @@ export function ZWorksHeader() {
         }
       />
       <ZLink
-        href={LinkedIn}
+        href={UrlLinkedIn}
         name="linked-in"
         target="_blank"
         label={

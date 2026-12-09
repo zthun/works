@@ -1,4 +1,5 @@
 import { ZAvatarImageBuilder, ZRouteBuilder } from "@zthun/fashion-boutique";
+import { ZUrlBuilder } from "@zthun/webigail-url";
 
 const ImageAboutMe = "/images/site-map/about-me.png";
 const ImageProjects = "/images/site-map/projects.png";
@@ -39,3 +40,6 @@ export const ZRoutesSiteMap = [
   ZRouteProjects,
   ZRouteWorkHistory,
 ];
+
+export const UrlGithub = new ZUrlBuilder().github("zthun").build();
+export const UrlLinkedIn = new ZUrlBuilder().linkedIn("anthony-bonta").build();
