@@ -1,4 +1,5 @@
 import { isTagged, ZTag } from "@zthun/helpful-reflection";
+import { isUndefined, omitBy } from "lodash-es";
 
 /**
  * The type of project.
@@ -146,7 +147,9 @@ export class ZProjectBuilder {
   }
 
   public build(): IZProject {
-    return this._project;
+    const clone = structuredClone(this._project);
+
+    return omitBy(clone, isUndefined) as IZProject;
   }
 }
 
