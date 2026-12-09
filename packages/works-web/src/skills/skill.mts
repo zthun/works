@@ -31,17 +31,17 @@ export interface IZSkill {
 export class ZSkillBuilder {
   private readonly _skill: IZSkill = {};
 
-  public id(id: string): this {
+  public id(id: string | undefined): this {
     this._skill._id = id;
     return this;
   }
 
-  public name(name: string): this {
+  public name(name: string | undefined): this {
     this._skill.name = name;
     return this;
   }
 
-  public type(type: ZSkillType): this {
+  public type(type: ZSkillType | undefined): this {
     this._skill.type = type;
     return this;
   }
@@ -51,7 +51,7 @@ export class ZSkillBuilder {
   public tool = this.type.bind(this, ZSkillType.Tool);
   public cloud = this.type.bind(this, ZSkillType.Cloud);
 
-  public ranking(ranking: ZSkillRanking): this {
+  public ranking(ranking: ZSkillRanking | undefined): this {
     this._skill.ranking = ranking;
     return this;
   }
