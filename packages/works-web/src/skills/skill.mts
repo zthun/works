@@ -1,3 +1,4 @@
+import { isTagged, ZTag } from "@zthun/helpful-reflection";
 import { isUndefined, omitBy } from "lodash-es";
 
 export enum ZSkillType {
@@ -21,6 +22,7 @@ export enum ZSkillRanking {
 }
 
 export interface IZSkill {
+  _id?: string;
   name?: string;
   type?: ZSkillType;
   ranking?: ZSkillRanking;
@@ -28,6 +30,11 @@ export interface IZSkill {
 
 export class ZSkillBuilder {
   private readonly _skill: IZSkill = {};
+
+  public id(id: string): this {
+    this._skill._id = id;
+    return this;
+  }
 
   public name(name: string): this {
     this._skill.name = name;
@@ -64,5 +71,26 @@ export class ZSkillBuilder {
     const clone = structuredClone(this._skill);
 
     return omitBy(clone, isUndefined) as IZSkill;
+  }
+}
+
+const KnownSkill = "known-skill";
+
+export class ZKnownSkills {
+  public static all(): IZSkill[] {
+    return Object.getOwnPropertyNames(ZKnownSkills)
+      .filter((name) => isTagged(KnownSkill, ZKnownSkills, name))
+      .map((name) => ZKnownSkills[name] as () => IZSkill)
+      .map((createSkill) => createSkill.call(ZKnownSkills));
+  }
+
+  @ZTag(KnownSkill)
+  public static typescript(): IZSkill {
+    return new ZSkillBuilder()
+      .id("typescript")
+      .name("TypeScript")
+      .language()
+      .canTrainOthers()
+      .build();
   }
 }
