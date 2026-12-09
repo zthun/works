@@ -3,6 +3,7 @@ import { ZAvatarImageBuilder, ZRouteBuilder } from "@zthun/fashion-boutique";
 const ImageAboutMe = "/images/site-map/about-me.png";
 const ImageProjects = "/images/site-map/projects.png";
 const ImageWorkHistory = "/images/site-map/work-history.png";
+const ImageSkills = "/images/site-map/skills.png";
 
 export const ZRouteAboutMe = new ZRouteBuilder()
   .path("/about-me")
@@ -25,12 +26,16 @@ export const ZRouteWorkHistory = new ZRouteBuilder()
   .description("My Work History")
   .build();
 
+export const ZRouteSkills = new ZRouteBuilder()
+  .path("skills")
+  .avatar(new ZAvatarImageBuilder().src(ImageSkills).build())
+  .name("Skills")
+  .description("What I know")
+  .build();
+
 export const ZRoutesSiteMap = [
   ZRouteAboutMe,
+  ZRouteSkills,
   ZRouteProjects,
   ZRouteWorkHistory,
 ];
-
-export const ZLinkGithub = new ZRouteBuilder().github("zthun").build();
-
-export const ZLinksSiteMap = [ZLinkGithub];

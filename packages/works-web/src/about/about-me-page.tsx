@@ -73,20 +73,6 @@ export function ZAboutMePage() {
 
       <ZGrid columns={{ xl: "1fr 1fr", sm: "1fr" }} gap={ZSizeFixed.Large}>
         <ZCard
-          className="ZAboutMePage-skills"
-          TitleProps={{
-            heading: "Skills",
-            subHeading: "What I know",
-            avatar: (
-              <ZImage
-                src="/images/about/skills.png"
-                width={ZSizeFixed.Medium}
-              />
-            ),
-          }}
-        ></ZCard>
-
-        <ZCard
           className="ZAboutMePage-education"
           TitleProps={{
             heading: "Education",
