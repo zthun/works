@@ -1,18 +1,20 @@
-import { ZCard, ZStack } from "@zthun/fashion-boutique";
+import { ZGrid } from "@zthun/fashion-boutique";
 import { ZSizeFixed } from "@zthun/fashion-tailor";
-import { ZOrientation } from "@zthun/helpful-fn";
+
+import { ZSkillType } from "./skill.mjs";
+import { ZSkillsCard } from "./skills-card.js";
 
 export function ZSkillsPage() {
   return (
-    <ZStack
+    <ZGrid
       className="ZSkillsPage-root"
-      orientation={ZOrientation.Vertical}
+      columns={{ xl: "1fr 1fr", md: "1fr" }}
       gap={ZSizeFixed.Large}
     >
-      <ZCard TitleProps={{ heading: "Languages" }} />
-      <ZCard TitleProps={{ heading: "Frameworks" }} />
-      <ZCard TitleProps={{ heading: "Tools" }} />
-      <ZCard TitleProps={{ heading: "Cloud" }} />
-    </ZStack>
+      <ZSkillsCard type={ZSkillType.Language} />
+      <ZSkillsCard type={ZSkillType.Framework} />
+      <ZSkillsCard type={ZSkillType.Tool} />
+      <ZSkillsCard type={ZSkillType.Cloud} />
+    </ZGrid>
   );
 }
