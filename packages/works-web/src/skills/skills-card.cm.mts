@@ -4,6 +4,7 @@ import { firstTruthy, required } from "@zthun/helpful-fn";
 
 import type { IZSkill, ZSkillRanking, ZSkillType } from "./skill.mjs";
 import { ZSkillBuilder } from "./skill.mjs";
+import { castSkillId } from "./skill-id.mjs";
 
 export class ZSkillsCardComponentModel extends ZCircusComponentModel {
   public static readonly Selector = ".ZSkillsCard-root";
@@ -20,7 +21,7 @@ export class ZSkillsCardComponentModel extends ZCircusComponentModel {
         const name = await nameElement.text();
 
         return new ZSkillBuilder()
-          .id(firstTruthy(undefined, _id))
+          .id(firstTruthy(undefined, castSkillId(_id)))
           .name(name)
           .ranking(firstTruthy(undefined, +ranking as ZSkillRanking))
           .type(type)

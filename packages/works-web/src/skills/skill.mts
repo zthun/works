@@ -1,6 +1,8 @@
 import { isTagged, ZTag } from "@zthun/helpful-reflection";
 import { isUndefined, omitBy } from "lodash-es";
 
+import { castSkillId, type ZSkillId } from "./skill-id.mjs";
+
 export enum ZSkillType {
   Language = "language",
   Framework = "framework",
@@ -23,7 +25,7 @@ export enum ZSkillRanking {
 }
 
 export interface IZSkill {
-  _id?: string;
+  _id?: ZSkillId;
   name?: string;
   type?: ZSkillType;
   ranking?: ZSkillRanking;
@@ -32,7 +34,7 @@ export interface IZSkill {
 export class ZSkillBuilder {
   private readonly _skill: IZSkill = {};
 
-  public id(id: string | undefined): this {
+  public id(id?: ZSkillId): this {
     this._skill._id = id;
     return this;
   }
@@ -89,7 +91,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static typescript(): IZSkill {
     return new ZSkillBuilder()
-      .id("typescript")
+      .id(castSkillId("typescript"))
       .name("TypeScript")
       .language()
       .canTrainOthers()
@@ -99,7 +101,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static javaScript(): IZSkill {
     return new ZSkillBuilder()
-      .id("javascript")
+      .id(castSkillId("javascript"))
       .name("JavaScript")
       .language()
       .canTrainOthers()
@@ -109,7 +111,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static cSharp(): IZSkill {
     return new ZSkillBuilder()
-      .id("c-sharp")
+      .id(castSkillId("c-sharp"))
       .name("C#")
       .language()
       .canTrainOthers()
@@ -119,7 +121,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static java(): IZSkill {
     return new ZSkillBuilder()
-      .id("java")
+      .id(castSkillId("java"))
       .name("Java")
       .language()
       .expert()
@@ -129,7 +131,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static sql(): IZSkill {
     return new ZSkillBuilder()
-      .id("sql")
+      .id(castSkillId("sql"))
       .name("SQL")
       .language()
       .expert()
@@ -139,7 +141,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static html(): IZSkill {
     return new ZSkillBuilder()
-      .id("html")
+      .id(castSkillId("html"))
       .name("HTML (including HTML5)")
       .language()
       .usedAtWorkALot()
@@ -149,7 +151,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static css(): IZSkill {
     return new ZSkillBuilder()
-      .id("css")
+      .id(castSkillId("css"))
       .name("CSS")
       .language()
       .usedAtWorkALot()
@@ -159,7 +161,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static xml(): IZSkill {
     return new ZSkillBuilder()
-      .id("xml")
+      .id(castSkillId("xml"))
       .name("XML")
       .language()
       .usedAtWorkALot()
@@ -169,7 +171,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static sass(): IZSkill {
     return new ZSkillBuilder()
-      .id("sass")
+      .id(castSkillId("sass"))
       .name("Sass")
       .language()
       .usedAtWorkSome()
@@ -179,7 +181,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static python(): IZSkill {
     return new ZSkillBuilder()
-      .id("python")
+      .id(castSkillId("python"))
       .name("Python")
       .language()
       .usedAtWorkSome()
@@ -189,7 +191,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static json(): IZSkill {
     return new ZSkillBuilder()
-      .id("json")
+      .id(castSkillId("json"))
       .name("JSON")
       .language()
       .expert()
@@ -199,7 +201,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static react(): IZSkill {
     return new ZSkillBuilder()
-      .id("react")
+      .id(castSkillId("react"))
       .name("React.js")
       .framework()
       .expert()
@@ -209,7 +211,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static dotNet(): IZSkill {
     return new ZSkillBuilder()
-      .id("dotnet")
+      .id(castSkillId("dotnet"))
       .name(".NET")
       .framework()
       .canTrainOthers()
@@ -219,7 +221,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static angular(): IZSkill {
     return new ZSkillBuilder()
-      .id("angular")
+      .id(castSkillId("angular"))
       .name("Angular")
       .framework()
       .expert()
@@ -229,7 +231,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static nestJs(): IZSkill {
     return new ZSkillBuilder()
-      .id("nestjs")
+      .id(castSkillId("nestjs"))
       .name("NestJS")
       .framework()
       .usedAtWorkALot()
@@ -239,7 +241,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static spring(): IZSkill {
     return new ZSkillBuilder()
-      .id("spring")
+      .id(castSkillId("spring"))
       .name("Spring Framework")
       .framework()
       .usedAtWorkALot()
@@ -249,7 +251,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static wpf(): IZSkill {
     return new ZSkillBuilder()
-      .id("wpf")
+      .id(castSkillId("wpf"))
       .name("WPF")
       .framework()
       .usedAtWorkALot()
@@ -259,7 +261,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static bootstrap(): IZSkill {
     return new ZSkillBuilder()
-      .id("bootstrap")
+      .id(castSkillId("bootstrap"))
       .name("Bootstrap")
       .framework()
       .usedAtWorkSome()
@@ -269,7 +271,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static vitest(): IZSkill {
     return new ZSkillBuilder()
-      .id("vitest")
+      .id(castSkillId("vitest"))
       .name("Vitest")
       .framework()
       .usedAtWorkALot()
@@ -279,7 +281,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static jest(): IZSkill {
     return new ZSkillBuilder()
-      .id("jest")
+      .id(castSkillId("jest"))
       .name("Jest")
       .framework()
       .usedAtWorkALot()
@@ -289,7 +291,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static junit(): IZSkill {
     return new ZSkillBuilder()
-      .id("junit")
+      .id(castSkillId("junit"))
       .name("JUnit")
       .framework()
       .usedAtWorkSome()
@@ -299,7 +301,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static mockito(): IZSkill {
     return new ZSkillBuilder()
-      .id("mockito")
+      .id(castSkillId("mockito"))
       .name("Mockito")
       .framework()
       .usedAtWorkSome()
@@ -309,7 +311,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static nunit(): IZSkill {
     return new ZSkillBuilder()
-      .id("nunit")
+      .id(castSkillId("nunit"))
       .name("NUnit")
       .framework()
       .usedAtWorkSome()
@@ -319,7 +321,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static nodeJs(): IZSkill {
     return new ZSkillBuilder()
-      .id("nodejs")
+      .id(castSkillId("nodejs"))
       .name("Node.js")
       .tool()
       .expert()
@@ -328,13 +330,18 @@ export class ZKnownSkills {
 
   @ZTag(KnownSkill)
   public static git(): IZSkill {
-    return new ZSkillBuilder().id("git").name("Git").tool().expert().build();
+    return new ZSkillBuilder()
+      .id(castSkillId("git"))
+      .name("Git")
+      .tool()
+      .expert()
+      .build();
   }
 
   @ZTag(KnownSkill)
   public static visualStudio(): IZSkill {
     return new ZSkillBuilder()
-      .id("visual-studio")
+      .id(castSkillId("visual-studio"))
       .name("Visual Studio")
       .tool()
       .expert()
@@ -344,7 +351,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static visualStudioCode(): IZSkill {
     return new ZSkillBuilder()
-      .id("visual-studio-code")
+      .id(castSkillId("visual-studio-code"))
       .name("Visual Studio Code")
       .tool()
       .usedAtWorkALot()
@@ -354,7 +361,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static sqlServer(): IZSkill {
     return new ZSkillBuilder()
-      .id("sql-server")
+      .id(castSkillId("sql-server"))
       .name("Microsoft SQL Server")
       .tool()
       .expert()
@@ -364,7 +371,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static docker(): IZSkill {
     return new ZSkillBuilder()
-      .id("docker")
+      .id(castSkillId("docker"))
       .name("Docker")
       .tool()
       .usedAtWorkALot()
@@ -374,7 +381,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static vite(): IZSkill {
     return new ZSkillBuilder()
-      .id("vite")
+      .id(castSkillId("vite"))
       .name("Vite")
       .tool()
       .usedAtWorkALot()
@@ -384,7 +391,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static yarn(): IZSkill {
     return new ZSkillBuilder()
-      .id("yarn")
+      .id(castSkillId("yarn"))
       .name("Yarn")
       .tool()
       .usedAtWorkALot()
@@ -394,7 +401,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static eslint(): IZSkill {
     return new ZSkillBuilder()
-      .id("eslint")
+      .id(castSkillId("eslint"))
       .name("ESLint")
       .tool()
       .usedAtWorkALot()
@@ -404,7 +411,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static mongoDb(): IZSkill {
     return new ZSkillBuilder()
-      .id("mongodb")
+      .id(castSkillId("mongodb"))
       .name("MongoDB")
       .tool()
       .usedAtWorkALot()
@@ -414,7 +421,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static postgreSql(): IZSkill {
     return new ZSkillBuilder()
-      .id("postgresql")
+      .id(castSkillId("postgresql"))
       .name("PostgreSQL")
       .tool()
       .usedAtWorkSome()
@@ -424,7 +431,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static redis(): IZSkill {
     return new ZSkillBuilder()
-      .id("redis")
+      .id(castSkillId("redis"))
       .name("Redis")
       .tool()
       .usedAtWorkSome()
@@ -434,7 +441,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static moduleFederation(): IZSkill {
     return new ZSkillBuilder()
-      .id("module-federation")
+      .id(castSkillId("module-federation"))
       .name("Module Federation")
       .tool()
       .usedAtWorkSome()
@@ -444,7 +451,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static karma(): IZSkill {
     return new ZSkillBuilder()
-      .id("karma")
+      .id(castSkillId("karma"))
       .name("Karma")
       .tool()
       .usedAtWorkSome()
@@ -454,7 +461,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static gradle(): IZSkill {
     return new ZSkillBuilder()
-      .id("gradle")
+      .id(castSkillId("gradle"))
       .name("Gradle")
       .tool()
       .usedAtWorkSome()
@@ -464,7 +471,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static aws(): IZSkill {
     return new ZSkillBuilder()
-      .id("aws")
+      .id(castSkillId("aws"))
       .name("Amazon Web Services (AWS)")
       .cloud()
       .usedAtWorkALot()
@@ -474,7 +481,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static azure(): IZSkill {
     return new ZSkillBuilder()
-      .id("azure")
+      .id(castSkillId("azure"))
       .name("Microsoft Azure")
       .cloud()
       .usedAtWorkALot()
@@ -484,7 +491,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static gcp(): IZSkill {
     return new ZSkillBuilder()
-      .id("gcp")
+      .id(castSkillId("gcp"))
       .name("Google Cloud Platform (GCP)")
       .cloud()
       .usedAtWorkALot()
@@ -494,7 +501,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static kubernetes(): IZSkill {
     return new ZSkillBuilder()
-      .id("kubernetes")
+      .id(castSkillId("kubernetes"))
       .name("Kubernetes")
       .cloud()
       .usedAtWorkSome()
@@ -504,7 +511,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static systemArchitecture(): IZSkill {
     return new ZSkillBuilder()
-      .id("system-architecture")
+      .id(castSkillId("system-architecture"))
       .name("System Architecture")
       .engineering()
       .expert()
@@ -514,7 +521,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static platformArchitecture(): IZSkill {
     return new ZSkillBuilder()
-      .id("platform-architecture")
+      .id(castSkillId("platform-architecture"))
       .name("Platform Architecture")
       .engineering()
       .expert()
@@ -524,7 +531,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static systemsDesign(): IZSkill {
     return new ZSkillBuilder()
-      .id("systems-design")
+      .id(castSkillId("systems-design"))
       .name("Systems Design")
       .engineering()
       .expert()
@@ -534,7 +541,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static eventDrivenArchitecture(): IZSkill {
     return new ZSkillBuilder()
-      .id("event-driven-architecture")
+      .id(castSkillId("event-driven-architecture"))
       .name("Event-Driven Architecture")
       .engineering()
       .usedAtWorkALot()
@@ -544,7 +551,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static testDrivenDevelopment(): IZSkill {
     return new ZSkillBuilder()
-      .id("test-driven-development")
+      .id(castSkillId("test-driven-development"))
       .name("Test-Driven Development")
       .engineering()
       .canTrainOthers()
@@ -554,7 +561,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static restApis(): IZSkill {
     return new ZSkillBuilder()
-      .id("rest-apis")
+      .id(castSkillId("rest-apis"))
       .name("REST APIs")
       .engineering()
       .usedAtWorkALot()
@@ -564,7 +571,7 @@ export class ZKnownSkills {
   @ZTag(KnownSkill)
   public static dataStructures(): IZSkill {
     return new ZSkillBuilder()
-      .id("data-structures")
+      .id(castSkillId("data-structures"))
       .name("Data Structures")
       .engineering()
       .usedAtWorkALot()
