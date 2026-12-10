@@ -64,7 +64,7 @@ export class ZRoleBuilder {
     return this;
   }
 
-  public skill(skill: ZSkillId | ZSkillId[]): this {
+  public skill(skill: ZSkillId | readonly ZSkillId[]): this {
     const skills = firstDefined([], this._role.skills);
     return this.skills(skills.concat(skill));
   }
