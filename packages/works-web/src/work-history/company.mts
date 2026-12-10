@@ -27,6 +27,11 @@ export class ZCompanyBuilder {
     return this;
   }
 
+  public website(website?: string): this {
+    this._company.website = website;
+    return this;
+  }
+
   public build(): IZCompany {
     const clone = cloneDeep(this._company);
     return omitBy(clone, isUndefined) as IZCompany;
