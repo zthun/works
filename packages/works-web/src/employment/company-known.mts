@@ -1,19 +1,7 @@
-import { isTagged, ZTag } from "@zthun/helpful-reflection";
-
 import { type IZCompany, ZCompanyBuilder } from "./company.mjs";
 import { castCompanyId } from "./company-id.mjs";
 
-const KnownCompany = "known-company";
-
 export class ZCompanyKnown {
-  public static all(): IZCompany[] {
-    return Object.getOwnPropertyNames(ZCompanyKnown)
-      .filter((name) => isTagged(KnownCompany, ZCompanyKnown, name))
-      .map((name) => ZCompanyKnown[name] as () => IZCompany)
-      .map((createCompany) => createCompany.call(ZCompanyKnown));
-  }
-
-  @ZTag(KnownCompany)
   public static microtechSystems(): IZCompany {
     return new ZCompanyBuilder()
       .id(castCompanyId("microtech-systems-inc"))
@@ -23,7 +11,6 @@ export class ZCompanyKnown {
       .build();
   }
 
-  @ZTag(KnownCompany)
   public static exterroFtk(): IZCompany {
     return new ZCompanyBuilder()
       .id(castCompanyId("exterro-ftk"))
@@ -33,7 +20,6 @@ export class ZCompanyKnown {
       .build();
   }
 
-  @ZTag(KnownCompany)
   public static woltersKluwer(): IZCompany {
     return new ZCompanyBuilder()
       .id(castCompanyId("wolters-kluwer"))
@@ -43,7 +29,6 @@ export class ZCompanyKnown {
       .build();
   }
 
-  @ZTag(KnownCompany)
   public static trintech(): IZCompany {
     return new ZCompanyBuilder()
       .id(castCompanyId("trintech"))
@@ -53,7 +38,6 @@ export class ZCompanyKnown {
       .build();
   }
 
-  @ZTag(KnownCompany)
   public static homecareHomebase(): IZCompany {
     return new ZCompanyBuilder()
       .id(castCompanyId("homecare-homebase"))
@@ -63,7 +47,6 @@ export class ZCompanyKnown {
       .build();
   }
 
-  @ZTag(KnownCompany)
   public static apriori(): IZCompany {
     return new ZCompanyBuilder()
       .id(castCompanyId("apriori"))
@@ -73,7 +56,6 @@ export class ZCompanyKnown {
       .build();
   }
 
-  @ZTag(KnownCompany)
   public static gafEnergy(): IZCompany {
     return new ZCompanyBuilder()
       .id(castCompanyId("gaf-energy"))
