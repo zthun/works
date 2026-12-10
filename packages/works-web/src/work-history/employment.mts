@@ -1,4 +1,3 @@
-import type { IZAddress } from "@zthun/helpful-fn";
 import { isUndefined, omitBy } from "lodash-es";
 
 import type { IZCompany } from "./company.mjs";
@@ -13,7 +12,6 @@ export enum ZEmploymentLocation {
 export interface IZEmployment {
   _id?: string;
   company?: IZCompany;
-  headquarters?: IZAddress;
   location?: ZEmploymentLocation;
   roles?: IZRole[];
 }
@@ -28,11 +26,6 @@ export class ZEmploymentBuilder {
 
   public company(company?: IZCompany): this {
     this._employment.company = structuredClone(company);
-    return this;
-  }
-
-  public headquarters(headquarters?: IZAddress): this {
-    this._employment.headquarters = structuredClone(headquarters);
     return this;
   }
 
