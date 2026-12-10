@@ -1,11 +1,11 @@
 import { ZDataRequestBuilder } from "@zthun/helpful-query";
 import { describe, expect, it } from "vitest";
 
-import { ZSkillsKnown } from "./skills-known.mjs";
+import { ZSkillKnown } from "./skill-known.mjs";
 import { ZSkillsService } from "./skills-service.mjs";
 
 describe("ZSkillsService", () => {
-  const all = ZSkillsKnown.all();
+  const all = ZSkillKnown.all();
 
   const createTestTarget = () => new ZSkillsService();
 

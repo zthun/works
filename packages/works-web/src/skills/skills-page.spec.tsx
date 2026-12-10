@@ -11,7 +11,7 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { mock } from "vitest-mock-extended";
 
 import { ZSkillType } from "./skill.mjs";
-import { ZSkillsKnown } from "./skills-known.mjs";
+import { ZSkillKnown } from "./skill-known.mjs";
 import { ZSkillsPageComponentModel } from "./skills-page.cm.mjs";
 import { ZSkillsPage } from "./skills-page.js";
 import type { IZSkillsService } from "./skills-service.mjs";
@@ -19,7 +19,7 @@ import { ZSkillsServiceContext } from "./skills-service.mjs";
 
 describe("ZSkillsPage", () => {
   const types = Object.values(ZSkillType);
-  const source = new ZDataSourceStatic(ZSkillsKnown.all());
+  const source = new ZDataSourceStatic(ZSkillKnown.all());
 
   let _renderer: IZCircusSetup;
   let _driver: IZCircusDriver;

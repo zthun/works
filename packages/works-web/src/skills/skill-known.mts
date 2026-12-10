@@ -5,12 +5,12 @@ import { castSkillId } from "./skill-id.mjs";
 
 const KnownSkill = "known-skill";
 
-export class ZSkillsKnown {
+export class ZSkillKnown {
   public static all(): IZSkill[] {
-    return Object.getOwnPropertyNames(ZSkillsKnown)
-      .filter((name) => isTagged(KnownSkill, ZSkillsKnown, name))
-      .map((name) => ZSkillsKnown[name] as () => IZSkill)
-      .map((createSkill) => createSkill.call(ZSkillsKnown));
+    return Object.getOwnPropertyNames(ZSkillKnown)
+      .filter((name) => isTagged(KnownSkill, ZSkillKnown, name))
+      .map((name) => ZSkillKnown[name] as () => IZSkill)
+      .map((createSkill) => createSkill.call(ZSkillKnown));
   }
 
   @ZTag(KnownSkill)
