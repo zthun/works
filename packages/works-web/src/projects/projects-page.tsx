@@ -27,7 +27,7 @@ export function ZProjectsPage() {
             sm: "1fr",
           },
         }}
-        renderItem={(p) => <ZProjectTile value={p} />}
+        renderItem={(p) => <ZProjectTile key={p._id} value={p} />}
       />
     </ZCard>
   );
