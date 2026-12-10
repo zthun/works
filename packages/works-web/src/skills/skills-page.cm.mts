@@ -37,4 +37,12 @@ export class ZSkillsPageComponentModel extends ZCircusComponentModel {
       ZSkillType.Cloud,
     );
   }
+
+  public [ZSkillType.Engineering](): Promise<ZSkillsCardComponentModel> {
+    return ZCircusBy.first(
+      this.driver,
+      ZSkillsCardComponentModel,
+      ZSkillType.Engineering,
+    );
+  }
 }

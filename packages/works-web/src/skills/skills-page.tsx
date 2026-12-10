@@ -15,6 +15,7 @@ export function ZSkillsPage() {
       <ZSkillsCard type={ZSkillType.Framework} />
       <ZSkillsCard type={ZSkillType.Tool} />
       <ZSkillsCard type={ZSkillType.Cloud} />
+      <ZSkillsCard type={ZSkillType.Engineering} />
     </ZGrid>
   );
 }

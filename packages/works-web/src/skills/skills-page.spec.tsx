@@ -103,6 +103,7 @@ describe("ZSkillsPage", () => {
       const actual = await card.skills();
 
       // Assert.
+      expect(actual).toHaveLength(expected.length);
       expect(actual).toEqual(expect.arrayContaining(expected));
     },
   );

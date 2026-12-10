@@ -25,6 +25,7 @@ const TypeLabels: Record<ZSkillType, string> = {
   [ZSkillType.Framework]: "Frameworks",
   [ZSkillType.Tool]: "Tools",
   [ZSkillType.Cloud]: "Cloud",
+  [ZSkillType.Engineering]: "Engineering",
 };
 
 const TypeAvatarUrls: Record<ZSkillType, string> = {
@@ -32,6 +33,7 @@ const TypeAvatarUrls: Record<ZSkillType, string> = {
   [ZSkillType.Framework]: "/images/skills/frameworks.png",
   [ZSkillType.Tool]: "/images/skills/tools.png",
   [ZSkillType.Cloud]: "/images/skills/cloud.png",
+  [ZSkillType.Engineering]: "/images/site-map/skills.png",
 };
 
 const RankingLabels: Record<ZSkillRanking, string> = {
