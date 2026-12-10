@@ -3,6 +3,7 @@
   "$schema": "https://raw.githubusercontent.com/streetsidesoftware/cspell/master/cspell.schema.json",
   "language": "en",
   "words": [
+    "accessdata",
     "apriori",
     "Bonta",
     "BUILDKIT",
@@ -16,8 +17,10 @@
     "libc",
     "lumberjacky",
     "microtech",
+    "MVVM",
     "nunit",
     "pokedexii",
+    "Silverlight",
     "sonoma",
     "thunworks",
     "trilean",
