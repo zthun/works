@@ -9,7 +9,8 @@ import {
 import { useAsyncState } from "@zthun/helpful-react";
 import { createContext, use, useMemo } from "react";
 
-import { type IZSkill, ZKnownSkills, type ZSkillType } from "./skill.mjs";
+import { type IZSkill, type ZSkillType } from "./skill.mjs";
+import { ZSkillsKnown } from "./skills-known.mjs";
 
 export interface IZSkillsService extends IZDataSource<IZSkill> {}
 
@@ -25,7 +26,7 @@ export class ZSkillsService implements IZSkillsService {
       .build();
 
   private static readonly source = new ZDataSourceStatic<IZSkill>(
-    ZKnownSkills.all(),
+    ZSkillsKnown.all(),
     ZSkillsService.options,
   );
 
