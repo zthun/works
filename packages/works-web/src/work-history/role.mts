@@ -1,4 +1,5 @@
-import type { ZNullable } from "@zthun/helpful-fn";
+import type { ZDateTime } from "@zthun/helpful-fn";
+import { firstDefined } from "@zthun/helpful-fn";
 import { isUndefined, omitBy } from "lodash-es";
 
 import type { ZSkillId } from "../skills/skill-id.mjs";
@@ -6,8 +7,8 @@ import type { ZSkillId } from "../skills/skill-id.mjs";
 export interface IZRole {
   _id?: string;
   title?: string;
-  start?: EpochTimeStamp;
-  end?: ZNullable<EpochTimeStamp>;
+  start?: ZDateTime;
+  end?: ZDateTime;
   responsibilities?: string[];
   achievements?: string[];
   skills?: ZSkillId[];
@@ -26,19 +27,26 @@ export class ZRoleBuilder {
     return this;
   }
 
-  public start(start?: EpochTimeStamp): this {
+  public start(start?: ZDateTime): this {
     this._role.start = start;
     return this;
   }
 
-  public end(end?: ZNullable<EpochTimeStamp>): this {
+  public end(end?: ZDateTime): this {
     this._role.end = end;
     return this;
   }
 
+  public current = this.end.bind(this, null);
+
   public responsibilities(responsibilities?: readonly string[]): this {
     this._role.responsibilities = responsibilities?.slice();
     return this;
+  }
+
+  public responsibility(responsibility: string | string[]): this {
+    const responsibilities = firstDefined([], this._role.responsibilities);
+    return this.responsibilities(responsibilities.concat(responsibility));
   }
 
   public achievements(achievements?: readonly string[]): this {
@@ -46,9 +54,19 @@ export class ZRoleBuilder {
     return this;
   }
 
+  public achievement(achievement: string | string[]): this {
+    const achievements = firstDefined([], this._role.achievements);
+    return this.achievements(achievements.concat(achievement));
+  }
+
   public skills(skills?: readonly ZSkillId[]): this {
     this._role.skills = skills?.slice();
     return this;
+  }
+
+  public skill(skill: ZSkillId | ZSkillId[]): this {
+    const skills = firstDefined([], this._role.skills);
+    return this.skills(skills.concat(skill));
   }
 
   public build(): IZRole {
