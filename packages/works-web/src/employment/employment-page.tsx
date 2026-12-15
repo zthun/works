@@ -1,7 +1,7 @@
 import { ZGridView } from "@zthun/fashion-boutique";
 import { ZSizeFixed } from "@zthun/fashion-tailor";
 
-import { ZEmploymentCard } from "./employment-card.js";
+import { ZEmploymentDetails } from "./employment-details.js";
 import { useEmploymentService } from "./employment-service.mjs";
 
 export function ZEmploymentPage() {
@@ -14,7 +14,7 @@ export function ZEmploymentPage() {
       GridProps={{
         gap: ZSizeFixed.Medium,
       }}
-      renderItem={(v) => <ZEmploymentCard key={v._id} value={v} />}
+      renderItem={(v) => <ZEmploymentDetails key={v._id} value={v} />}
     />
   );
 }

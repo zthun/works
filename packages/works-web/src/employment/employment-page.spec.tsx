@@ -40,7 +40,7 @@ describe("ZEmploymentPage", () => {
     _driver = await _renderer.setup();
 
     const page = await ZCircusBy.first(_driver, ZEmploymentPageComponentModel);
-    const grid = await page.grid();
+    const grid = await page.container();
     const suspense = await grid.suspense();
     await suspense.load();
 
@@ -52,7 +52,7 @@ describe("ZEmploymentPage", () => {
     const target = await createTestTarget();
 
     // Act.
-    const actual = await target.cards();
+    const actual = await target.details();
 
     // Assert.
     expect(actual.length).toEqual(employments.length);
@@ -63,7 +63,7 @@ describe("ZEmploymentPage", () => {
       // Arrange.
       const target = await createTestTarget();
       const microtech = ZEmploymentKnown.microtechSystems();
-      const _microtech = await target.card(microtech._id!);
+      const _microtech = await target.detail(microtech._id!);
 
       // Act.
       const actual = await _microtech?.company();
@@ -77,7 +77,7 @@ describe("ZEmploymentPage", () => {
       vi.spyOn(globalThis, "open").mockReturnValueOnce(null);
       const target = await createTestTarget();
       const gafEnergy = ZEmploymentKnown.gafEnergy();
-      const _gafEnergy = await target.card(gafEnergy._id!);
+      const _gafEnergy = await target.detail(gafEnergy._id!);
 
       // Act.
       await _gafEnergy?.goToCompanyWebsite();
@@ -94,7 +94,7 @@ describe("ZEmploymentPage", () => {
       // Arrange.
       const target = await createTestTarget();
       const apriori = ZEmploymentKnown.apriori();
-      const _apriori = await target.card(apriori._id!);
+      const _apriori = await target.detail(apriori._id!);
 
       // Act.
       const actual = await _apriori?.roles();
@@ -109,7 +109,7 @@ describe("ZEmploymentPage", () => {
       // Arrange.
       const target = await createTestTarget();
       const apriori = ZEmploymentKnown.apriori();
-      const card = await target.card(apriori._id!);
+      const card = await target.detail(apriori._id!);
       const roles = await card!.roles();
 
       // Act.
@@ -123,7 +123,7 @@ describe("ZEmploymentPage", () => {
       // Arrange.
       const target = await createTestTarget();
       const apriori = ZEmploymentKnown.apriori();
-      const card = await target.card(apriori._id!);
+      const card = await target.detail(apriori._id!);
       const roles = await card!.roles();
 
       // Act.

@@ -22,7 +22,7 @@ import { ZEmploymentRoleDetails } from "./employment-role-details.js";
 
 export interface IZEmploymentCard extends IZComponentValueReadonly<IZEmployment> {}
 
-export function ZEmploymentCard({ value }: IZEmploymentCard) {
+export function ZEmploymentDetails({ value }: IZEmploymentCard) {
   const { secondary } = useFashionTheme();
 
   const _value = useMemo(

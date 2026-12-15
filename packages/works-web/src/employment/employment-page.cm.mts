@@ -1,20 +1,24 @@
 import { ZCircusBy, ZCircusComponentModel } from "@zthun/cirque";
 import { ZGridViewComponentModel } from "@zthun/fashion-boutique";
 
-import { ZEmploymentCardComponentModel } from "./employment-card.cm.mjs";
+import { ZEmploymentDetailsComponentModel } from "./employment-details.cm.mjs";
 
 export class ZEmploymentPageComponentModel extends ZCircusComponentModel {
   public static readonly Selector = ".ZEmploymentPage-root";
 
-  public grid(): Promise<ZGridViewComponentModel> {
+  public container(): Promise<ZGridViewComponentModel> {
     return Promise.resolve(new ZGridViewComponentModel(this.driver));
   }
 
-  public cards(): Promise<ZEmploymentCardComponentModel[]> {
-    return ZCircusBy.all(this.driver, ZEmploymentCardComponentModel);
+  public details(): Promise<ZEmploymentDetailsComponentModel[]> {
+    return ZCircusBy.all(this.driver, ZEmploymentDetailsComponentModel);
   }
 
-  public card(id: string): Promise<ZEmploymentCardComponentModel | null> {
-    return ZCircusBy.optional(this.driver, ZEmploymentCardComponentModel, id);
+  public detail(id: string): Promise<ZEmploymentDetailsComponentModel | null> {
+    return ZCircusBy.optional(
+      this.driver,
+      ZEmploymentDetailsComponentModel,
+      id,
+    );
   }
 }

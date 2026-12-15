@@ -7,7 +7,7 @@ import {
 
 import { ZEmploymentRoleDetailsComponentModel } from "./employment-role-details.cm.mjs";
 
-export class ZEmploymentCardComponentModel extends ZCircusComponentModel {
+export class ZEmploymentDetailsComponentModel extends ZCircusComponentModel {
   public static readonly Selector = ".ZEmploymentCard-root";
 
   private async _company(): Promise<IZCircusDriver> {
