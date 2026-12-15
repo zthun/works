@@ -1,17 +1,16 @@
 import type { IZComponentValueReadonly } from "@zthun/fashion-boutique";
 import {
   useFashionTheme,
+  ZCaption,
   ZCard,
-  ZChip,
-  ZGrid,
   ZH5,
   ZImage,
   ZLink,
   ZStack,
 } from "@zthun/fashion-boutique";
 import { ZSizeFixed } from "@zthun/fashion-tailor";
-import type { IZFashion } from "@zthun/fashion-theme";
 import { firstDefined } from "@zthun/helpful-fn";
+import { startCase } from "lodash-es";
 import { useMemo } from "react";
 
 import {
@@ -24,25 +23,14 @@ import { ZEmploymentRoleDetails } from "./employment-role-details.js";
 export interface IZEmploymentCard extends IZComponentValueReadonly<IZEmployment> {}
 
 export function ZEmploymentCard({ value }: IZEmploymentCard) {
-  const { secondary, primary, warning, success } = useFashionTheme();
+  const { secondary } = useFashionTheme();
 
   const _value = useMemo(
     () => firstDefined(new ZEmploymentBuilder().build(), value),
     [value],
   );
 
-  const { company, roles, location = ZEmploymentLocation.OnSite } = _value;
-
-  const locationToFashion: Record<ZEmploymentLocation, IZFashion> = useMemo(
-    () => ({
-      [ZEmploymentLocation.Remote]: success,
-      [ZEmploymentLocation.Hybrid]: primary,
-      [ZEmploymentLocation.OnSite]: warning,
-    }),
-    [success, primary, warning],
-  );
-
-  const fashion = locationToFashion[location];
+  const { company, roles, location = ZEmploymentLocation.Onsite } = _value;
 
   return (
     <ZCard
@@ -50,24 +38,18 @@ export function ZEmploymentCard({ value }: IZEmploymentCard) {
       name={_value._id}
       TitleProps={{
         heading: (
-          <ZGrid
-            columns={{ xl: "1fr auto", sm: "auto" }}
-            gap={ZSizeFixed.Small}
-            align={{ items: "center" }}
-          >
-            <ZLink
-              href={company?.website}
-              target="_blank"
-              fashion={secondary}
-              label={
-                <ZH5 className="ZEmploymentCard-company-name" compact>
-                  {company?.name}
-                </ZH5>
-              }
-            />
-            <ZChip fashion={fashion}>{location}</ZChip>
-          </ZGrid>
+          <ZLink
+            href={company?.website}
+            target="_blank"
+            fashion={secondary}
+            label={
+              <ZH5 className="ZEmploymentCard-company-name" compact>
+                {company?.name}
+              </ZH5>
+            }
+          />
         ),
+        subHeading: <ZCaption compact>{startCase(location)}</ZCaption>,
         avatar: (
           <ZImage
             src={company?.logo}
