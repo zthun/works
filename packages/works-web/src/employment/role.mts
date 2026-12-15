@@ -1,6 +1,6 @@
 import type { ZDateTime } from "@zthun/helpful-fn";
 import { firstDefined } from "@zthun/helpful-fn";
-import { isUndefined, omitBy } from "lodash-es";
+import { castArray, isUndefined, omitBy } from "lodash-es";
 
 import type { ZSkillId } from "../skills/skill-id.mjs";
 
@@ -65,12 +65,9 @@ export class ZRoleBuilder {
   }
 
   public skill(skill?: ZSkillId | readonly ZSkillId[]): this {
-    if (skill == null) {
-      return this;
-    }
-
+    const newSkills = castArray(skill).filter(Boolean);
     const skills = firstDefined([], this._role.skills);
-    return this.skills(skills.concat(skill));
+    return this.skills(skills.concat(newSkills));
   }
 
   public build(): IZRole {
