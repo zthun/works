@@ -7,7 +7,7 @@ import {
   ZSubtitle,
 } from "@zthun/fashion-boutique";
 import { ZSizeFixed } from "@zthun/fashion-tailor";
-import { firstDefined, formatDateTime, ZDateFormats } from "@zthun/helpful-fn";
+import { firstDefined, formatDateTime } from "@zthun/helpful-fn";
 import { useMemo } from "react";
 
 import { type IZRole, ZRoleBuilder } from "./role.mjs";
@@ -23,7 +23,7 @@ export function ZEmploymentRoleDetails({ value }: IZEmploymentRoleDetails) {
   const { title, start, end, responsibilities, achievements } = _value;
 
   function renderDateRange() {
-    const format = ZDateFormats.LocalDate;
+    const format = "MMMM yyyy";
 
     const fmtStart = formatDateTime(start, { format });
     const fmtEnd = end == null ? "Present" : formatDateTime(end, { format });
