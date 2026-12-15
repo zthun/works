@@ -1,4 +1,3 @@
-import type { IZCircusDriver } from "@zthun/cirque";
 import {
   ZCircusActBuilder,
   ZCircusBy,
@@ -8,14 +7,10 @@ import {
 import { ZEmploymentRoleDetailsComponentModel } from "./employment-role-details.cm.mjs";
 
 export class ZEmploymentDetailsComponentModel extends ZCircusComponentModel {
-  public static readonly Selector = ".ZEmploymentCard-root";
-
-  private async _company(): Promise<IZCircusDriver> {
-    return this.driver.select(".ZEmploymentCard-company-name");
-  }
+  public static readonly Selector = ".ZEmploymentDetails-root";
 
   public async company(): Promise<string> {
-    const name = await this._company();
+    const name = await this.driver.select(".ZEmploymentDetails-company-name");
     return name.text();
   }
 
@@ -24,8 +19,7 @@ export class ZEmploymentDetailsComponentModel extends ZCircusComponentModel {
   }
 
   public async goToCompanyWebsite(): Promise<void> {
-    const company = await this._company();
     const act = new ZCircusActBuilder().click().build();
-    await company.perform(act);
+    await this.driver.perform(act);
   }
 }

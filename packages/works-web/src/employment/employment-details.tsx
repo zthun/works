@@ -1,18 +1,18 @@
 import type { IZComponentValueReadonly } from "@zthun/fashion-boutique";
 import {
-  useFashionTheme,
   ZCaption,
-  ZCard,
+  ZContentTitle,
   ZH5,
   ZImage,
-  ZLink,
   ZStack,
+  ZTile,
 } from "@zthun/fashion-boutique";
 import { ZSizeFixed } from "@zthun/fashion-tailor";
 import { firstDefined } from "@zthun/helpful-fn";
 import { startCase } from "lodash-es";
 import { useMemo } from "react";
 
+import { ZCompanyBuilder } from "./company.mjs";
 import {
   type IZEmployment,
   ZEmploymentBuilder,
@@ -20,50 +20,48 @@ import {
 } from "./employment.mjs";
 import { ZEmploymentRoleDetails } from "./employment-role-details.js";
 
-export interface IZEmploymentCard extends IZComponentValueReadonly<IZEmployment> {}
+export interface IZEmploymentDetails extends IZComponentValueReadonly<IZEmployment> {}
 
-export function ZEmploymentDetails({ value }: IZEmploymentCard) {
-  const { secondary } = useFashionTheme();
-
+export function ZEmploymentDetails({ value }: IZEmploymentDetails) {
   const _value = useMemo(
     () => firstDefined(new ZEmploymentBuilder().build(), value),
     [value],
   );
 
-  const { company, roles, location = ZEmploymentLocation.Onsite } = _value;
+  const {
+    company = ZCompanyBuilder.Empty,
+    roles,
+    location = ZEmploymentLocation.Onsite,
+  } = _value;
+
+  const { website = "", name, logo } = company;
 
   return (
-    <ZCard
-      className="ZEmploymentCard-root"
+    <ZTile
+      className="ZEmploymentDetails-root"
       name={_value._id}
-      TitleProps={{
-        heading: (
-          <ZLink
-            href={company?.website}
-            target="_blank"
-            fashion={secondary}
-            label={
-              <ZH5 className="ZEmploymentCard-company-name" compact>
-                {company?.name}
-              </ZH5>
-            }
-          />
-        ),
-        subHeading: <ZCaption compact>{startCase(location)}</ZCaption>,
-        avatar: (
-          <ZImage
-            src={company?.logo}
-            width={ZSizeFixed.Medium}
-            height={ZSizeFixed.Medium}
-          />
-        ),
-      }}
+      onActivate={() => globalThis.open(website, "_blank", "noopener")}
     >
-      <ZStack className="ZEmploymentCard-roles" gap={ZSizeFixed.Medium}>
+      <ZStack gap={ZSizeFixed.Medium}>
+        <ZContentTitle
+          heading={
+            <ZH5 className="ZEmploymentDetails-company-name" compact>
+              {name}
+            </ZH5>
+          }
+          subHeading={<ZCaption compact>{startCase(location)}</ZCaption>}
+          avatar={
+            <ZImage
+              src={logo}
+              width={ZSizeFixed.Medium}
+              height={ZSizeFixed.Medium}
+            />
+          }
+        />
         {roles?.map((r) => (
           <ZEmploymentRoleDetails key={r._id} value={r} />
         ))}
       </ZStack>
-    </ZCard>
+    </ZTile>
   );
 }

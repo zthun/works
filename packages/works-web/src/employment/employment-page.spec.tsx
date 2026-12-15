@@ -47,7 +47,7 @@ describe("ZEmploymentPage", () => {
     return page;
   };
 
-  it("should render a card for every employment", async () => {
+  it("should render a tile for every employment", async () => {
     // Arrange.
     const target = await createTestTarget();
 
@@ -72,7 +72,7 @@ describe("ZEmploymentPage", () => {
       expect(actual).toEqual(microtech.company?.name);
     });
 
-    it("should navigate to the company website in a new window when the name is clicked", async () => {
+    it("should open the company website in a new window when the tile is clicked", async () => {
       // Arrange.
       vi.spyOn(globalThis, "open").mockReturnValueOnce(null);
       const target = await createTestTarget();
@@ -86,11 +86,11 @@ describe("ZEmploymentPage", () => {
       expect(globalThis.open).toHaveBeenCalledWith(
         gafEnergy.company?.website,
         "_blank",
-        expect.anything(),
+        "noopener",
       );
     });
 
-    it("should render all roles for an employment card", async () => {
+    it("should render all roles for an employment tile", async () => {
       // Arrange.
       const target = await createTestTarget();
       const apriori = ZEmploymentKnown.apriori();

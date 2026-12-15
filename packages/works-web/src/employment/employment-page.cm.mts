@@ -7,7 +7,7 @@ export class ZEmploymentPageComponentModel extends ZCircusComponentModel {
   public static readonly Selector = ".ZEmploymentPage-root";
 
   public container(): Promise<ZGridViewComponentModel> {
-    return Promise.resolve(new ZGridViewComponentModel(this.driver));
+    return ZCircusBy.first(this.driver, ZGridViewComponentModel);
   }
 
   public details(): Promise<ZEmploymentDetailsComponentModel[]> {
