@@ -12,7 +12,13 @@ import { createRoot } from "react-dom/client";
 
 import { ZAboutMePage } from "./about/about-me-page.js";
 import { ZWorksApp } from "./app/app.js";
-import { ZRouteAboutMe, ZRouteProjects, ZRouteSkills } from "./app/site-map.js";
+import {
+  ZEmployment,
+  ZRouteAboutMe,
+  ZRouteProjects,
+  ZRouteSkills,
+} from "./app/site-map.js";
+import { ZEmploymentPage } from "./employment/employment-page.js";
 import { ZProjectsPage } from "./projects/projects-page.js";
 import { ZSkillsPage } from "./skills/skills-page.js";
 
@@ -27,6 +33,7 @@ container.render(
             <ZRoute path={ZRouteAboutMe.path} element={<ZAboutMePage />} />
             <ZRoute path={ZRouteProjects.path} element={<ZProjectsPage />} />
             <ZRoute path={ZRouteSkills.path} element={<ZSkillsPage />} />
+            <ZRoute path={ZEmployment.path} element={<ZEmploymentPage />} />
             <ZRoute path="/" element={<ZNavigate to={ZRouteAboutMe.path} />} />
             <ZRoute path="*" element={<ZNotFound />} />
           </ZRoute>

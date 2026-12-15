@@ -20,10 +20,10 @@ export const ZRouteProjects = new ZRouteBuilder()
   .description("Projects I worked on")
   .build();
 
-export const ZRouteWorkHistory = new ZRouteBuilder()
-  .path("work-history")
+export const ZEmployment = new ZRouteBuilder()
+  .path("employment")
   .avatar(new ZAvatarImageBuilder().src(ImageWorkHistory).build())
-  .name("Work History")
+  .name("Employment")
   .description("My Work History")
   .build();
 
@@ -38,7 +38,7 @@ export const ZRoutesSiteMap = [
   ZRouteAboutMe,
   ZRouteSkills,
   ZRouteProjects,
-  ZRouteWorkHistory,
+  ZEmployment,
 ];
 
 export const UrlGithub = new ZUrlBuilder().github("zthun").build();
