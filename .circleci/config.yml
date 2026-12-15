@@ -68,7 +68,6 @@ jobs:
             docker login -u $DOCKERHUB_USER -p $DOCKERHUB_PASSWORD
             docker buildx create --use
             docker buildx build --target works-web -t zthun/works-web:latest -t zthun/works-web:$(npm show @zthun/works-web version) --progress=plain --platform linux/arm64,linux/amd64 --push .
-            docker buildx build --target works-api -t zthun/works-api:latest -t zthun/works-api:$(npm show @zthun/works-api version) --progress=plain --platform linux/arm64,linux/amd64 --push .
 workflows:
   make:
     jobs:
