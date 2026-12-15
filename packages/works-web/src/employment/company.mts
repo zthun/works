@@ -10,6 +10,8 @@ export interface IZCompany {
 }
 
 export class ZCompanyBuilder {
+  public static readonly Empty = Object.freeze(new ZCompanyBuilder().build());
+
   private readonly _company: IZCompany = {};
 
   public id(id?: ZCompanyId): this {
