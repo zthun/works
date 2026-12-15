@@ -7,7 +7,7 @@ import {
 import { ZCircusSetupRenderer } from "@zthun/cirque-du-react";
 import { ZDataSourceStatic } from "@zthun/helpful-query";
 import type { Mocked } from "vitest";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { mock } from "vitest-mock-extended";
 
 import { ZEmploymentKnown } from "./employment-known.mjs";
@@ -30,6 +30,7 @@ describe("ZEmploymentPage", () => {
     _employment.retrieve.mockImplementation((r) => employment.retrieve(r));
   });
 
+  afterEach(() => vi.resetAllMocks());
   afterEach(() => ZCircusDestroy.sequential(_driver, _renderer));
 
   const createTestTarget = async () => {
@@ -69,6 +70,24 @@ describe("ZEmploymentPage", () => {
 
       // Assert.
       expect(actual).toEqual(microtech.company?.name);
+    });
+
+    it("should navigate to the company website in a new window when the name is clicked", async () => {
+      // Arrange.
+      vi.spyOn(globalThis, "open").mockReturnValueOnce(null);
+      const target = await createTestTarget();
+      const gafEnergy = ZEmploymentKnown.gafEnergy();
+      const _gafEnergy = await target.card(gafEnergy._id!);
+
+      // Act.
+      await _gafEnergy?.goToCompanyWebsite();
+
+      // Assert.
+      expect(globalThis.open).toHaveBeenCalledWith(
+        gafEnergy.company?.website,
+        "_blank",
+        expect.anything(),
+      );
     });
 
     it("should render all roles for an employment card", async () => {
