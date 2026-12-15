@@ -1,26 +1,18 @@
-# Description
+# Zthunworks Web
 
-This is the marketing and front page for the zthunworks web site.
+`@zthun/works-web` is the React application for Anthony Bonta’s portfolio.
+Visitors can browse projects, open source repositories, and see which skills
+Anthony used in each role. The site bundles its data and runs without an API
+server.
 
-## Usage
+You can view the live website at [zthunworks.com](https://zthunworks.com)
 
-The client is meant to be ran in a docker container.
+## Run with Docker
 
-```sh
-docker run -p 4200:80 zthun/works-web
-```
-
-You can run it locally, but you will need to set up the appropriate server
-yourself. It's possible to use nginx, IIS, Apache, or any other server that can
-host static web files. There is no official way to run it outside of a docker
-container since the actual production run of the zthunworks client runs in a
-docker container that lives in a kubernetes cluster.
+The published image serves the site with NGINX on port 80.
 
 ```sh
-# Installs the website to the global npm package repository.
-npm install -g @zthun/works-web
+docker run --rm -p 127.0.0.1:4200:80 zthun/works-web
 ```
 
-If you do choose to run it locally, the client assumes that the api server is
-housed on the same domain as the server and can be accessed through the same
-base url with /api appended to it.
+Open [http://127.0.0.1:4200](http://127.0.0.1:4200).
