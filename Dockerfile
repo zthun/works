@@ -1,22 +1,22 @@
-FROM node:lts as setup
+FROM node:lts AS setup
 RUN npm install --global corepack && corepack enable
 WORKDIR /usr/dev
 COPY . .
 RUN yarn install
 
-FROM setup as analyze
+FROM setup AS analyze
 RUN yarn lint
 
-FROM setup as check
+FROM setup AS check
 RUN yarn check
 
-FROM setup as test
+FROM setup AS test
 RUN yarn test
 
-FROM setup as build
+FROM setup AS build
 RUN yarn build
 
-FROM build as release
+FROM build AS release
 USER root
 RUN git config --global credential.helper store && \
     git config --global user.name "Circle CI" && \
@@ -33,8 +33,8 @@ RUN --mount=type=secret,id=GIT_CREDENTIALS,dst=/root/.git-credentials npx lerna 
 RUN --mount=type=secret,id=NPM_ID_TOKEN,env=NPM_ID_TOKEN,required=true \
     CIRCLECI=true npx lerna publish from-package --yes
 
-FROM node:lts-alpine as works-web-install
+FROM node:lts-alpine AS works-web-install
 RUN npm install -g @zthun/works-web
 
-FROM nginx:mainline-alpine as works-web
+FROM nginx:mainline-alpine AS works-web
 COPY --from=works-web-install /usr/local/lib/node_modules/@zthun/works-web/dist/. /usr/share/nginx/html/
