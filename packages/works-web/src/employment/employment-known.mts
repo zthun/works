@@ -21,6 +21,7 @@ export class ZEmploymentKnown {
     return new ZEmploymentBuilder()
       .id("microtech-systems-inc")
       .company(ZCompanyKnown.microtechSystems())
+      .onSite()
       .role(
         new ZRoleBuilder()
           .id("microtech-systems-inc-junior-software-engineer")
@@ -62,6 +63,7 @@ export class ZEmploymentKnown {
     return new ZEmploymentBuilder()
       .id("exterro-ftk")
       .company(ZCompanyKnown.exterroFtk())
+      .onSite()
       .role(
         new ZRoleBuilder()
           .id("exterro-ftk-senior-software-engineer")
@@ -100,6 +102,7 @@ export class ZEmploymentKnown {
     return new ZEmploymentBuilder()
       .id("wolters-kluwer")
       .company(ZCompanyKnown.woltersKluwer())
+      .onSite()
       .role(
         new ZRoleBuilder()
           .id("wolters-kluwer-senior-software-engineer")
@@ -144,6 +147,7 @@ export class ZEmploymentKnown {
     return new ZEmploymentBuilder()
       .id("trintech")
       .company(ZCompanyKnown.trintech())
+      .hybrid()
       .role(
         new ZRoleBuilder()
           .id("trintech-senior-software-engineer")
@@ -199,6 +203,7 @@ export class ZEmploymentKnown {
     return new ZEmploymentBuilder()
       .id("homecare-homebase")
       .company(ZCompanyKnown.homecareHomebase())
+      .remote()
       .role(
         new ZRoleBuilder()
           .id("homecare-homebase-senior-software-engineer")
@@ -230,6 +235,7 @@ export class ZEmploymentKnown {
     return new ZEmploymentBuilder()
       .id("apriori")
       .company(ZCompanyKnown.apriori())
+      .remote()
       .roles([
         new ZRoleBuilder()
           .id("apriori-senior-software-engineer")
@@ -313,6 +319,7 @@ export class ZEmploymentKnown {
     return new ZEmploymentBuilder()
       .id("gaf-energy")
       .company(ZCompanyKnown.gafEnergy())
+      .remote()
       .role(
         new ZRoleBuilder()
           .id("gaf-energy-principal-software-engineer")
