@@ -10,6 +10,7 @@ import { ZSizeFixed } from "@zthun/fashion-tailor";
 import { firstDefined, formatDateTime } from "@zthun/helpful-fn";
 import { useMemo } from "react";
 
+import { ZEmploymentSkills } from "./employment-skills.js";
 import { type IZRole, ZRoleBuilder } from "./role.mjs";
 
 export interface IZEmploymentRoleDetails extends IZComponentValueReadonly<IZRole> {}
@@ -20,7 +21,7 @@ export function ZEmploymentRoleDetails({ value }: IZEmploymentRoleDetails) {
     [value],
   );
 
-  const { title, start, end, responsibilities, achievements } = _value;
+  const { title, start, end, responsibilities, achievements, skills } = _value;
 
   function renderDateRange() {
     const format = "MMMM yyyy";
@@ -78,6 +79,7 @@ export function ZEmploymentRoleDetails({ value }: IZEmploymentRoleDetails) {
 
       {renderResponsibilities()}
       {renderAchievements()}
+      {!!skills?.length && <ZEmploymentSkills value={skills} />}
     </ZStack>
   );
 }

@@ -10,6 +10,7 @@ import type { Mocked } from "vitest";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { mock } from "vitest-mock-extended";
 
+import { ZSkillKnown } from "../skills/skill-known.mjs";
 import { ZEmploymentKnown } from "./employment-known.mjs";
 import { ZEmploymentPageComponentModel } from "./employment-page.cm.mjs";
 import { ZEmploymentPage } from "./employment-page.js";
@@ -131,6 +132,24 @@ describe("ZEmploymentPage", () => {
 
       // Assert.
       expect(actual).toEqual(apriori.roles?.map((r) => r.achievements));
+    });
+
+    it("should show each role's skill names in order with their own fashions", async () => {
+      // Arrange.
+      const target = await createTestTarget();
+      const apriori = ZEmploymentKnown.apriori();
+      const tile = await target.detail(apriori._id!);
+      const roles = await tile!.roles();
+      const names = new Map(ZSkillKnown.all().map((s) => [s._id, s.name]));
+      const expected = apriori.roles?.map((role) =>
+        role.skills?.map((id) => ({ name: names.get(id), fashion: id })),
+      );
+
+      // Act.
+      const actual = () => Promise.all(roles.map((role) => role.skills()));
+
+      // Assert.
+      await expect.poll(actual).toEqual(expected);
     });
   });
 });

@@ -5,11 +5,13 @@ import {
   ZDataSourceStatic,
   ZDataSourceStaticOptionsBuilder,
   ZFilterBinaryBuilder,
+  ZFilterCollectionBuilder,
 } from "@zthun/helpful-query";
 import { useAsyncState } from "@zthun/helpful-react";
 import { createContext, use, useMemo } from "react";
 
 import { type IZSkill, type ZSkillType } from "./skill.mjs";
+import type { ZSkillId } from "./skill-id.mjs";
 import { ZSkillKnown } from "./skill-known.mjs";
 
 export interface IZSkillsService extends IZDataSource<IZSkill> {}
@@ -48,6 +50,20 @@ export const ZSkillsServiceContext = createContext(
 );
 
 export const useSkillsService = () => use(ZSkillsServiceContext);
+
+export function useSkillsById(ids: ZSkillId[]) {
+  const skills = useSkillsService();
+  return useAsyncState(async () => {
+    const filter = new ZFilterCollectionBuilder()
+      .subject("_id")
+      .in()
+      .values(ids)
+      .build();
+    const request = new ZDataRequestBuilder().filter(filter).build();
+    const results = await skills.retrieve(request);
+    return new Map(results.map((skill) => [skill._id, skill]));
+  }, [skills, ids]);
+}
 
 export function useSkillsOfType(type: ZSkillType) {
   const skills = useSkillsService();
