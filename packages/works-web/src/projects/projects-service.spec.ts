@@ -1,41 +1,23 @@
-import { ZDataRequestBuilder, ZPageBuilder } from "@zthun/helpful-query";
-import {
-  ZHttpMethod,
-  ZHttpResultBuilder,
-  ZHttpServiceMock,
-} from "@zthun/webigail-http";
-import type { IZProject } from "@zthun/works-portfolio";
-import { ZProjectBuilder } from "@zthun/works-portfolio";
-import { beforeEach, describe, expect, it } from "vitest";
+import { ZDataRequestBuilder } from "@zthun/helpful-query";
+import { describe, expect, it } from "vitest";
 
+import { ZProjectKnown } from "./project.mjs";
 import { ZProjectsService } from "./projects-service.mjs";
 
 describe("ZProjectsService", () => {
-  let fashion: IZProject;
-  let works: IZProject;
-  let all: IZProject[];
+  const all = ZProjectKnown.all();
 
-  let _http: ZHttpServiceMock;
-
-  const createTestTarget = () => new ZProjectsService(_http);
-
-  beforeEach(() => {
-    fashion = new ZProjectBuilder().id("fashion").name("Fashion").build();
-    works = new ZProjectBuilder().id("works").name("Works").build();
-    all = [fashion, works];
-
-    _http = new ZHttpServiceMock();
-  });
+  const createTestTarget = () => new ZProjectsService();
 
   describe("Count", () => {
     it("should return the total count of all projects", async () => {
       // Arrange.
       const target = createTestTarget();
-      const url = target.api().page(1).size(1).build();
-      const page = new ZPageBuilder().all(all).build();
-      _http.set(url, ZHttpMethod.Get, new ZHttpResultBuilder(page).build());
+      const request = new ZDataRequestBuilder().build();
+
       // Act.
-      const actual = await target.count(new ZDataRequestBuilder().build());
+      const actual = await target.count(request);
+
       // Assert.
       expect(actual).toEqual(all.length);
     });
@@ -45,17 +27,11 @@ describe("ZProjectsService", () => {
     it("should return the list of all projects", async () => {
       // Arrange.
       const target = createTestTarget();
-      const r = new ZDataRequestBuilder().page(1).size(10).search("p").build();
-      const url = target
-        .api()
-        .page(r.page)
-        .size(r.size)
-        .search(r.search)
-        .build();
-      const page = new ZPageBuilder().all(all).build();
-      _http.set(url, ZHttpMethod.Get, new ZHttpResultBuilder(page).build());
+      const request = new ZDataRequestBuilder().build();
+
       // Act.
-      const actual = await target.retrieve(r);
+      const actual = await target.retrieve(request);
+
       // Assert.
       expect(actual).toEqual(all);
     });
