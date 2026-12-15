@@ -4,13 +4,12 @@ import {
   ZDataSearchFields,
   ZDataSourceStatic,
   ZDataSourceStaticOptionsBuilder,
-  ZFilterBinaryBuilder,
   ZFilterCollectionBuilder,
 } from "@zthun/helpful-query";
 import { useAsyncState } from "@zthun/helpful-react";
-import { createContext, use, useMemo } from "react";
+import { createContext, use } from "react";
 
-import { type IZSkill, type ZSkillType } from "./skill.mjs";
+import type { IZSkill } from "./skill.mjs";
 import type { ZSkillId } from "./skill-id.mjs";
 import { ZSkillKnown } from "./skill-known.mjs";
 
@@ -63,23 +62,4 @@ export function useSkillsById(ids: ZSkillId[]) {
     const results = await skills.retrieve(request);
     return new Map(results.map((skill) => [skill._id, skill]));
   }, [skills, ids]);
-}
-
-export function useSkillsOfType(type: ZSkillType) {
-  const skills = useSkillsService();
-  const request = useMemo(
-    () =>
-      new ZDataRequestBuilder()
-        .filter(
-          new ZFilterBinaryBuilder()
-            .subject("type")
-            .equal()
-            .value(type)
-            .build(),
-        )
-        .build(),
-    [type],
-  );
-
-  return useAsyncState(() => skills.retrieve(request), [skills, request]);
 }
