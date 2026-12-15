@@ -9,6 +9,7 @@ export function ZEmploymentPage() {
 
   return (
     <ZGridView
+      className="ZEmploymentPage-root"
       dataSource={employment}
       GridProps={{
         gap: ZSizeFixed.Medium,

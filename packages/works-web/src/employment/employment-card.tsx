@@ -20,8 +20,13 @@ export function ZEmploymentCard({ value }: IZEmploymentCard) {
   return (
     <ZCard
       className="ZEmploymentCard-root"
+      name={_value._id}
       TitleProps={{
-        heading: <ZH5 compact>{company?.name}</ZH5>,
+        heading: (
+          <ZH5 className="ZEmploymentCard-company-name" compact>
+            {company?.name}
+          </ZH5>
+        ),
         avatar: (
           <ZImage
             src={company?.logo}

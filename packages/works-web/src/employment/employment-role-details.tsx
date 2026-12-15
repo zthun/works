@@ -35,7 +35,11 @@ export function ZEmploymentRoleDetails({ value }: IZEmploymentRoleDetails) {
     return (
       <div className="ZEmploymentRoleDetails-responsibilities">
         {responsibilities?.map((text) => (
-          <ZParagraph key={text} compact>
+          <ZParagraph
+            className="ZEmploymentRoleDetails-responsibility"
+            key={text}
+            compact
+          >
             {text}
           </ZParagraph>
         ))}
@@ -50,7 +54,12 @@ export function ZEmploymentRoleDetails({ value }: IZEmploymentRoleDetails) {
           <ZCaption compact>Achievements ({achievements?.length})</ZCaption>
           <ul style={{ margin: 0 }}>
             {achievements?.map((text) => (
-              <ZCaption Element="li" compact key="text">
+              <ZCaption
+                className="ZEmploymentRoleDetails-achievement"
+                Element="li"
+                compact
+                key={text}
+              >
                 {text}
               </ZCaption>
             ))}
