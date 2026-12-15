@@ -10,6 +10,7 @@
   "type": "module",
   "scripts": {
     "build": "vite build",
+    "preview": "vite preview",
     "debug": "vite"
   },
   "author": {
@@ -23,6 +24,7 @@
     "dist"
   ],
   "devDependencies": {
+    "@emotion/css": "^11.13.5",
     "@zthun/cirque": "^7.2.17",
     "@zthun/cirque-du-react": "^7.2.17",
     "@zthun/cirque-du-selenium": "^7.2.17",
