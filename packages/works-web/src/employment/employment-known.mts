@@ -21,7 +21,7 @@ export class ZEmploymentKnown {
     return new ZEmploymentBuilder()
       .id("microtech-systems-inc")
       .company(ZCompanyKnown.microtechSystems())
-      .onSite()
+      .onsite()
       .role(
         new ZRoleBuilder()
           .id("microtech-systems-inc-junior-software-engineer")
@@ -63,7 +63,7 @@ export class ZEmploymentKnown {
     return new ZEmploymentBuilder()
       .id("exterro-ftk")
       .company(ZCompanyKnown.exterroFtk())
-      .onSite()
+      .onsite()
       .role(
         new ZRoleBuilder()
           .id("exterro-ftk-senior-software-engineer")
@@ -102,7 +102,7 @@ export class ZEmploymentKnown {
     return new ZEmploymentBuilder()
       .id("wolters-kluwer")
       .company(ZCompanyKnown.woltersKluwer())
-      .onSite()
+      .onsite()
       .role(
         new ZRoleBuilder()
           .id("wolters-kluwer-senior-software-engineer")

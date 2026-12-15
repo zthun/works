@@ -4,7 +4,7 @@ import type { IZCompany } from "./company.mjs";
 import type { IZRole } from "./role.mjs";
 
 export enum ZEmploymentLocation {
-  OnSite = "onsite",
+  Onsite = "onsite",
   Hybrid = "hybrid",
   Remote = "remote",
 }
@@ -34,7 +34,7 @@ export class ZEmploymentBuilder {
     return this;
   }
 
-  public onSite = this.location.bind(this, ZEmploymentLocation.OnSite);
+  public onsite = this.location.bind(this, ZEmploymentLocation.Onsite);
   public hybrid = this.location.bind(this, ZEmploymentLocation.Hybrid);
   public remote = this.location.bind(this, ZEmploymentLocation.Remote);
 
