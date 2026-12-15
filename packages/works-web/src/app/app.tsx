@@ -4,10 +4,10 @@ import { ZWorksHeader } from "./header.js";
 import { ZWorksSidebar } from "./sidebar.js";
 
 /**
- * Main application.
+ * Wraps the active page in the shared navigation layout.
  *
  * @returns
- *        The jsx for rendering the application.
+ *        The explorer with its header, sidebar and route outlet.
  */
 export function ZWorksApp() {
   return (

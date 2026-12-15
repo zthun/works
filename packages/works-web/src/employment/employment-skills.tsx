@@ -8,10 +8,23 @@ import { ZSkillFashions } from "../skills/skill-fashion.mjs";
 import type { ZSkillId } from "../skills/skill-id.mjs";
 import { useSkillsById } from "../skills/skills-service.mjs";
 
+/** Props for the skill chips for a position. */
 export interface IZEmploymentSkills {
+  /**
+   * Skill IDs in display order. Duplicate IDs and unnamed skills are skipped.
+   */
   value: ZSkillId[];
 }
 
+/**
+ * Renders the skill chips for a position.
+ *
+ * @param props -
+ *        The ordered skill IDs to resolve, supplied as `value`.
+ *
+ * @returns
+ *        One chip per distinct named skill, in first-occurrence order.
+ */
 export function ZEmploymentSkills({ value }: IZEmploymentSkills) {
   const [skills] = useSkillsById(value);
   const _skills = asStateData(skills, new Map<ZSkillId, IZSkill>());

@@ -5,6 +5,12 @@ import { ZRouteProjects } from "../app/site-map.js";
 import { ZProjectTile } from "./project-tile.js";
 import { useProjectsService } from "./projects-service.mjs";
 
+/**
+ * Displays a grid of projects from the active projects service.
+ *
+ * @returns
+ *        A card containing the responsive project grid.
+ */
 export function ZProjectsPage() {
   const projects = useProjectsService();
 

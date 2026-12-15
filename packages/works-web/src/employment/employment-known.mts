@@ -3,7 +3,14 @@ import { ZCompanyKnown } from "./company-known.mjs";
 import { type IZEmployment, ZEmploymentBuilder } from "./employment.mjs";
 import { ZRoleBuilder } from "./role.mjs";
 
+/** Groups roles by employer for the Employment page. */
 export class ZEmploymentKnown {
+  /**
+   * Collects the work history for the Employment page.
+   *
+   * @returns
+   *        Fresh employment records in reverse chronological order.
+   */
   public static all(): IZEmployment[] {
     return [
       ZEmploymentKnown.gafEnergy(),
@@ -17,6 +24,12 @@ export class ZEmploymentKnown {
   }
 
   // The resume gives month-level dates. Each date represents the start of that month.
+  /**
+   * Collects the positions held at Microtech Systems, Inc.
+   *
+   * @returns
+   *        A new record with the employer, work arrangement and roles.
+   */
   public static microtechSystems(): IZEmployment {
     return new ZEmploymentBuilder()
       .id("microtech-systems-inc")
@@ -59,6 +72,12 @@ export class ZEmploymentKnown {
       .build();
   }
 
+  /**
+   * Collects the positions held at Exterro FTK.
+   *
+   * @returns
+   *        A new record with the employer, work arrangement and roles.
+   */
   public static exterroFtk(): IZEmployment {
     return new ZEmploymentBuilder()
       .id("exterro-ftk")
@@ -98,6 +117,12 @@ export class ZEmploymentKnown {
       .build();
   }
 
+  /**
+   * Collects the positions held at Wolters Kluwer.
+   *
+   * @returns
+   *        A new record with the employer, work arrangement and roles.
+   */
   public static woltersKluwer(): IZEmployment {
     return new ZEmploymentBuilder()
       .id("wolters-kluwer")
@@ -143,6 +168,12 @@ export class ZEmploymentKnown {
       .build();
   }
 
+  /**
+   * Collects the positions held at Trintech.
+   *
+   * @returns
+   *        A new record with the employer, work arrangement and roles.
+   */
   public static trintech(): IZEmployment {
     return new ZEmploymentBuilder()
       .id("trintech")
@@ -199,6 +230,12 @@ export class ZEmploymentKnown {
       .build();
   }
 
+  /**
+   * Collects the positions held at Homecare Homebase.
+   *
+   * @returns
+   *        A new record with the employer, work arrangement and roles.
+   */
   public static homecareHomebase(): IZEmployment {
     return new ZEmploymentBuilder()
       .id("homecare-homebase")
@@ -231,6 +268,12 @@ export class ZEmploymentKnown {
       .build();
   }
 
+  /**
+   * Collects the positions held at aPriori.
+   *
+   * @returns
+   *        A new record with the employer, work arrangement and roles.
+   */
   public static apriori(): IZEmployment {
     return new ZEmploymentBuilder()
       .id("apriori")
@@ -315,6 +358,12 @@ export class ZEmploymentKnown {
       .build();
   }
 
+  /**
+   * Collects the positions held at GAF Energy.
+   *
+   * @returns
+   *        A new record with the employer, work arrangement and roles.
+   */
   public static gafEnergy(): IZEmployment {
     return new ZEmploymentBuilder()
       .id("gaf-energy")

@@ -10,6 +10,12 @@ import { ZSizeFixed, ZSizeVaried } from "@zthun/fashion-tailor";
 
 import { ZRoutesSiteMap } from "./site-map.js";
 
+/**
+ * Lists the site routes in navigation order.
+ *
+ * @returns
+ *        The site logo and navigation tree sized for the sidebar state.
+ */
 export function ZWorksSidebar() {
   const { expanded } = useExplorer();
 

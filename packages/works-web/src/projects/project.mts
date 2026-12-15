@@ -26,13 +26,13 @@ export enum ZProjectKind {
   Desktop = "desktop",
 
   /**
-   * Command line application.
+   * Command-line application.
    */
   Console = "console",
 }
 
 /**
- * Technology definitions that are used to code a project.
+ * Primary platform used to build a project.
  */
 export enum ZProjectTechnology {
   /**
@@ -41,17 +41,17 @@ export enum ZProjectTechnology {
   Other = "other",
 
   /**
-   * JavaScript + Node
+   * JavaScript on Node.js.
    */
   Node = "node",
 
   /**
-   * Java
+   * Java.
    */
   Java = "java",
 
   /**
-   * .Net
+   * .NET.
    */
   DotNet = "dotnet",
 }
@@ -61,7 +61,7 @@ export enum ZProjectTechnology {
  */
 export interface IZProject {
   /**
-   * The id of the project.
+   * Project identifier matching the icon filename without `.png`.
    */
   _id: string;
 
@@ -86,15 +86,21 @@ export interface IZProject {
   technology: ZProjectTechnology;
 
   /**
-   * The source code for the project.
+   * Repository URL opened when the tile is activated.
    */
   source?: string;
 }
 
 /**
- * A builder for an IZProject.
+ * Builds a project record for the gallery with chainable setters.
  */
 export class ZProjectBuilder {
+  /**
+   * Returns a blank project with both classifications set to `Other`.
+   *
+   * @returns
+   *        A new project with empty text fields and no source URL.
+   */
   public static empty() {
     return new ZProjectBuilder().build();
   }
@@ -107,45 +113,147 @@ export class ZProjectBuilder {
     technology: ZProjectTechnology.Other,
   };
 
+  /**
+   * Sets the identifier.
+   *
+   * @param id -
+   *        Project identifier matching the icon filename without `.png`.
+   *
+   * @returns
+   *        This builder.
+   */
   public id(id: string): this {
     this._project._id = id;
     return this;
   }
 
+  /**
+   * Sets the name.
+   *
+   * @param name -
+   *        Heading on the project tile.
+   *
+   * @returns
+   *        This builder.
+   */
   public name(name: string): this {
     this._project.name = name;
     return this;
   }
 
+  /**
+   * Sets the description.
+   *
+   * @param description -
+   *        Summary of what the project does.
+   *
+   * @returns
+   *        This builder.
+   */
   public description(description: string): this {
     this._project.description = description;
     return this;
   }
 
+  /**
+   * Sets the kind.
+   *
+   * @param kind -
+   *        Artifact type used for the kind label and icon.
+   *
+   * @returns
+   *        This builder.
+   */
   public kind(kind: ZProjectKind): this {
     this._project.kind = kind;
     return this;
   }
 
+  /**
+   * Sets the kind to shared library.
+   *
+   * @returns
+   *        This builder.
+   */
   public library = this.kind.bind(this, ZProjectKind.Library);
+  /**
+   * Sets the kind to desktop application.
+   *
+   * @returns
+   *        This builder.
+   */
   public desktop = this.kind.bind(this, ZProjectKind.Desktop);
+  /**
+   * Sets the kind to website.
+   *
+   * @returns
+   *        This builder.
+   */
   public web = this.kind.bind(this, ZProjectKind.Web);
+  /**
+   * Sets the kind to console application.
+   *
+   * @returns
+   *        This builder.
+   */
   public console = this.kind.bind(this, ZProjectKind.Console);
 
+  /**
+   * Sets the technology.
+   *
+   * @param technology -
+   *        Platform used for the technology label and icon.
+   *
+   * @returns
+   *        This builder.
+   */
   public technology(technology: ZProjectTechnology): this {
     this._project.technology = technology;
     return this;
   }
 
+  /**
+   * Sets the platform to Java.
+   *
+   * @returns
+   *        This builder.
+   */
   public java = this.technology.bind(this, ZProjectTechnology.Java);
+  /**
+   * Sets the platform to Node.js.
+   *
+   * @returns
+   *        This builder.
+   */
   public node = this.technology.bind(this, ZProjectTechnology.Node);
+  /**
+   * Sets the platform to .NET.
+   *
+   * @returns
+   *        This builder.
+   */
   public dotnet = this.technology.bind(this, ZProjectTechnology.DotNet);
 
+  /**
+   * Sets the source.
+   *
+   * @param source -
+   *        Repository URL opened when the tile is activated.
+   *
+   * @returns
+   *        This builder.
+   */
   public source(source: string): this {
     this._project.source = source;
     return this;
   }
 
+  /**
+   * Builds the project record from the current settings.
+   *
+   * @returns
+   *        An independent copy with undefined fields omitted.
+   */
   public build(): IZProject {
     const clone = structuredClone(this._project);
 
@@ -163,7 +271,7 @@ const KnownProject = "known-project";
  */
 export class ZProjectKnown {
   /**
-   * Retrieves all known implemented projects.
+   * Calls each static factory tagged with `KnownProject`.
    *
    * @returns
    *        A new array of all known projects.

@@ -54,6 +54,7 @@ const colors = {
   "data-structures": "#d9e2a1",
 };
 
+/** Maps skill IDs to the colors used for employment chips. */
 export const ZSkillFashions = new Map(
   Object.entries(colors).map(([id, foreground]) => [
     castSkillId(id),

@@ -5,7 +5,14 @@ import { castSkillId } from "./skill-id.mjs";
 
 const KnownSkill = "known-skill";
 
+/** Creates the skill catalog from factories tagged with `KnownSkill`. */
 export class ZSkillKnown {
+  /**
+   * Calls every factory tagged with `KnownSkill`.
+   *
+   * @returns
+   *        A new array containing one skill per tagged factory.
+   */
   public static all(): IZSkill[] {
     return Object.getOwnPropertyNames(ZSkillKnown)
       .filter((name) => isTagged(KnownSkill, ZSkillKnown, name))
@@ -13,6 +20,12 @@ export class ZSkillKnown {
       .map((createSkill) => createSkill.call(ZSkillKnown));
   }
 
+  /**
+   * Creates the TypeScript skill entry.
+   *
+   * @returns
+   *        A new skill in the language category with experience level 8.
+   */
   @ZTag(KnownSkill)
   public static typescript(): IZSkill {
     return new ZSkillBuilder()
@@ -23,6 +36,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the JavaScript skill entry.
+   *
+   * @returns
+   *        A new skill in the language category with experience level 8.
+   */
   @ZTag(KnownSkill)
   public static javaScript(): IZSkill {
     return new ZSkillBuilder()
@@ -33,6 +52,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the C# skill entry.
+   *
+   * @returns
+   *        A new skill in the language category with experience level 8.
+   */
   @ZTag(KnownSkill)
   public static cSharp(): IZSkill {
     return new ZSkillBuilder()
@@ -43,6 +68,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Java skill entry.
+   *
+   * @returns
+   *        A new skill in the language category with experience level 7.
+   */
   @ZTag(KnownSkill)
   public static java(): IZSkill {
     return new ZSkillBuilder()
@@ -53,6 +84,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the SQL skill entry.
+   *
+   * @returns
+   *        A new skill in the language category with experience level 7.
+   */
   @ZTag(KnownSkill)
   public static sql(): IZSkill {
     return new ZSkillBuilder()
@@ -63,6 +100,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the HTML (including HTML5) skill entry.
+   *
+   * @returns
+   *        A new skill in the language category with experience level 6.
+   */
   @ZTag(KnownSkill)
   public static html(): IZSkill {
     return new ZSkillBuilder()
@@ -73,6 +116,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the CSS skill entry.
+   *
+   * @returns
+   *        A new skill in the language category with experience level 6.
+   */
   @ZTag(KnownSkill)
   public static css(): IZSkill {
     return new ZSkillBuilder()
@@ -83,6 +132,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the XML skill entry.
+   *
+   * @returns
+   *        A new skill in the language category with experience level 6.
+   */
   @ZTag(KnownSkill)
   public static xml(): IZSkill {
     return new ZSkillBuilder()
@@ -93,6 +148,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Sass skill entry.
+   *
+   * @returns
+   *        A new skill in the language category with experience level 5.
+   */
   @ZTag(KnownSkill)
   public static sass(): IZSkill {
     return new ZSkillBuilder()
@@ -103,6 +164,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Python skill entry.
+   *
+   * @returns
+   *        A new skill in the language category with experience level 5.
+   */
   @ZTag(KnownSkill)
   public static python(): IZSkill {
     return new ZSkillBuilder()
@@ -113,6 +180,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the JSON skill entry.
+   *
+   * @returns
+   *        A new skill in the language category with experience level 7.
+   */
   @ZTag(KnownSkill)
   public static json(): IZSkill {
     return new ZSkillBuilder()
@@ -123,6 +196,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the React.js skill entry.
+   *
+   * @returns
+   *        A new skill in the framework category with experience level 7.
+   */
   @ZTag(KnownSkill)
   public static react(): IZSkill {
     return new ZSkillBuilder()
@@ -133,6 +212,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the .NET skill entry.
+   *
+   * @returns
+   *        A new skill in the framework category with experience level 8.
+   */
   @ZTag(KnownSkill)
   public static dotNet(): IZSkill {
     return new ZSkillBuilder()
@@ -143,6 +228,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Angular skill entry.
+   *
+   * @returns
+   *        A new skill in the framework category with experience level 7.
+   */
   @ZTag(KnownSkill)
   public static angular(): IZSkill {
     return new ZSkillBuilder()
@@ -153,6 +244,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the NestJS skill entry.
+   *
+   * @returns
+   *        A new skill in the framework category with experience level 6.
+   */
   @ZTag(KnownSkill)
   public static nestJs(): IZSkill {
     return new ZSkillBuilder()
@@ -163,6 +260,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Spring Framework skill entry.
+   *
+   * @returns
+   *        A new skill in the framework category with experience level 6.
+   */
   @ZTag(KnownSkill)
   public static spring(): IZSkill {
     return new ZSkillBuilder()
@@ -173,6 +276,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the WPF skill entry.
+   *
+   * @returns
+   *        A new skill in the framework category with experience level 6.
+   */
   @ZTag(KnownSkill)
   public static wpf(): IZSkill {
     return new ZSkillBuilder()
@@ -183,6 +292,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Bootstrap skill entry.
+   *
+   * @returns
+   *        A new skill in the framework category with experience level 5.
+   */
   @ZTag(KnownSkill)
   public static bootstrap(): IZSkill {
     return new ZSkillBuilder()
@@ -193,6 +308,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Vitest skill entry.
+   *
+   * @returns
+   *        A new skill in the framework category with experience level 6.
+   */
   @ZTag(KnownSkill)
   public static vitest(): IZSkill {
     return new ZSkillBuilder()
@@ -203,6 +324,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Jest skill entry.
+   *
+   * @returns
+   *        A new skill in the framework category with experience level 6.
+   */
   @ZTag(KnownSkill)
   public static jest(): IZSkill {
     return new ZSkillBuilder()
@@ -213,6 +340,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the JUnit skill entry.
+   *
+   * @returns
+   *        A new skill in the framework category with experience level 5.
+   */
   @ZTag(KnownSkill)
   public static junit(): IZSkill {
     return new ZSkillBuilder()
@@ -223,6 +356,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Mockito skill entry.
+   *
+   * @returns
+   *        A new skill in the framework category with experience level 5.
+   */
   @ZTag(KnownSkill)
   public static mockito(): IZSkill {
     return new ZSkillBuilder()
@@ -233,6 +372,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the NUnit skill entry.
+   *
+   * @returns
+   *        A new skill in the framework category with experience level 5.
+   */
   @ZTag(KnownSkill)
   public static nunit(): IZSkill {
     return new ZSkillBuilder()
@@ -243,6 +388,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Node.js skill entry.
+   *
+   * @returns
+   *        A new skill in the tool category with experience level 7.
+   */
   @ZTag(KnownSkill)
   public static nodeJs(): IZSkill {
     return new ZSkillBuilder()
@@ -253,6 +404,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Git skill entry.
+   *
+   * @returns
+   *        A new skill in the tool category with experience level 7.
+   */
   @ZTag(KnownSkill)
   public static git(): IZSkill {
     return new ZSkillBuilder()
@@ -263,6 +420,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Visual Studio skill entry.
+   *
+   * @returns
+   *        A new skill in the tool category with experience level 7.
+   */
   @ZTag(KnownSkill)
   public static visualStudio(): IZSkill {
     return new ZSkillBuilder()
@@ -273,6 +436,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Visual Studio Code skill entry.
+   *
+   * @returns
+   *        A new skill in the tool category with experience level 6.
+   */
   @ZTag(KnownSkill)
   public static visualStudioCode(): IZSkill {
     return new ZSkillBuilder()
@@ -283,6 +452,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Microsoft SQL Server skill entry.
+   *
+   * @returns
+   *        A new skill in the tool category with experience level 7.
+   */
   @ZTag(KnownSkill)
   public static sqlServer(): IZSkill {
     return new ZSkillBuilder()
@@ -293,6 +468,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Docker skill entry.
+   *
+   * @returns
+   *        A new skill in the tool category with experience level 6.
+   */
   @ZTag(KnownSkill)
   public static docker(): IZSkill {
     return new ZSkillBuilder()
@@ -303,6 +484,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Vite skill entry.
+   *
+   * @returns
+   *        A new skill in the tool category with experience level 6.
+   */
   @ZTag(KnownSkill)
   public static vite(): IZSkill {
     return new ZSkillBuilder()
@@ -313,6 +500,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Yarn skill entry.
+   *
+   * @returns
+   *        A new skill in the tool category with experience level 6.
+   */
   @ZTag(KnownSkill)
   public static yarn(): IZSkill {
     return new ZSkillBuilder()
@@ -323,6 +516,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the ESLint skill entry.
+   *
+   * @returns
+   *        A new skill in the tool category with experience level 6.
+   */
   @ZTag(KnownSkill)
   public static eslint(): IZSkill {
     return new ZSkillBuilder()
@@ -333,6 +532,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the MongoDB skill entry.
+   *
+   * @returns
+   *        A new skill in the tool category with experience level 6.
+   */
   @ZTag(KnownSkill)
   public static mongoDb(): IZSkill {
     return new ZSkillBuilder()
@@ -343,6 +548,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the PostgreSQL skill entry.
+   *
+   * @returns
+   *        A new skill in the tool category with experience level 5.
+   */
   @ZTag(KnownSkill)
   public static postgreSql(): IZSkill {
     return new ZSkillBuilder()
@@ -353,6 +564,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Redis skill entry.
+   *
+   * @returns
+   *        A new skill in the tool category with experience level 5.
+   */
   @ZTag(KnownSkill)
   public static redis(): IZSkill {
     return new ZSkillBuilder()
@@ -363,6 +580,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Module Federation skill entry.
+   *
+   * @returns
+   *        A new skill in the tool category with experience level 5.
+   */
   @ZTag(KnownSkill)
   public static moduleFederation(): IZSkill {
     return new ZSkillBuilder()
@@ -373,6 +596,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Karma skill entry.
+   *
+   * @returns
+   *        A new skill in the tool category with experience level 5.
+   */
   @ZTag(KnownSkill)
   public static karma(): IZSkill {
     return new ZSkillBuilder()
@@ -383,6 +612,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Gradle skill entry.
+   *
+   * @returns
+   *        A new skill in the tool category with experience level 5.
+   */
   @ZTag(KnownSkill)
   public static gradle(): IZSkill {
     return new ZSkillBuilder()
@@ -393,6 +628,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Amazon Web Services (AWS) skill entry.
+   *
+   * @returns
+   *        A new skill in the cloud category with experience level 6.
+   */
   @ZTag(KnownSkill)
   public static aws(): IZSkill {
     return new ZSkillBuilder()
@@ -403,6 +644,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Microsoft Azure skill entry.
+   *
+   * @returns
+   *        A new skill in the cloud category with experience level 6.
+   */
   @ZTag(KnownSkill)
   public static azure(): IZSkill {
     return new ZSkillBuilder()
@@ -413,6 +660,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Google Cloud Platform (GCP) skill entry.
+   *
+   * @returns
+   *        A new skill in the cloud category with experience level 6.
+   */
   @ZTag(KnownSkill)
   public static gcp(): IZSkill {
     return new ZSkillBuilder()
@@ -423,6 +676,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Kubernetes skill entry.
+   *
+   * @returns
+   *        A new skill in the cloud category with experience level 5.
+   */
   @ZTag(KnownSkill)
   public static kubernetes(): IZSkill {
     return new ZSkillBuilder()
@@ -433,6 +692,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the System Architecture skill entry.
+   *
+   * @returns
+   *        A new skill in the engineering category with experience level 7.
+   */
   @ZTag(KnownSkill)
   public static systemArchitecture(): IZSkill {
     return new ZSkillBuilder()
@@ -443,6 +708,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Platform Architecture skill entry.
+   *
+   * @returns
+   *        A new skill in the engineering category with experience level 7.
+   */
   @ZTag(KnownSkill)
   public static platformArchitecture(): IZSkill {
     return new ZSkillBuilder()
@@ -453,6 +724,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Systems Design skill entry.
+   *
+   * @returns
+   *        A new skill in the engineering category with experience level 7.
+   */
   @ZTag(KnownSkill)
   public static systemsDesign(): IZSkill {
     return new ZSkillBuilder()
@@ -463,6 +740,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Event-Driven Architecture skill entry.
+   *
+   * @returns
+   *        A new skill in the engineering category with experience level 6.
+   */
   @ZTag(KnownSkill)
   public static eventDrivenArchitecture(): IZSkill {
     return new ZSkillBuilder()
@@ -473,6 +756,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Test-Driven Development skill entry.
+   *
+   * @returns
+   *        A new skill in the engineering category with experience level 8.
+   */
   @ZTag(KnownSkill)
   public static testDrivenDevelopment(): IZSkill {
     return new ZSkillBuilder()
@@ -483,6 +772,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the REST APIs skill entry.
+   *
+   * @returns
+   *        A new skill in the engineering category with experience level 6.
+   */
   @ZTag(KnownSkill)
   public static restApis(): IZSkill {
     return new ZSkillBuilder()
@@ -493,6 +788,12 @@ export class ZSkillKnown {
       .build();
   }
 
+  /**
+   * Creates the Data Structures skill entry.
+   *
+   * @returns
+   *        A new skill in the engineering category with experience level 6.
+   */
   @ZTag(KnownSkill)
   public static dataStructures(): IZSkill {
     return new ZSkillBuilder()

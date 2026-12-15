@@ -13,8 +13,18 @@ import { useMemo } from "react";
 import { ZEmploymentSkills } from "./employment-skills.js";
 import { type IZRole, ZRoleBuilder } from "./role.mjs";
 
+/** Props for a position and its date range, duties and achievements. */
 export interface IZEmploymentRoleDetails extends IZComponentValueReadonly<IZRole> {}
 
+/**
+ * Renders a position and its date range, duties and achievements.
+ *
+ * @param props -
+ *        The position to display, supplied as `value`.
+ *
+ * @returns
+ *        The position, date range, duties, achievements and skill chips.
+ */
 export function ZEmploymentRoleDetails({ value }: IZEmploymentRoleDetails) {
   const _value = useMemo(
     () => firstDefined(new ZRoleBuilder().build(), value),
@@ -23,6 +33,12 @@ export function ZEmploymentRoleDetails({ value }: IZEmploymentRoleDetails) {
 
   const { title, start, end, responsibilities, achievements, skills } = _value;
 
+  /**
+   * Formats the dates for this position.
+   *
+   * @returns
+   *        The month and year range, ending in “Present” for an ongoing role.
+   */
   function renderDateRange() {
     const format = "MMMM yyyy";
 
@@ -32,6 +48,12 @@ export function ZEmploymentRoleDetails({ value }: IZEmploymentRoleDetails) {
     return `${fmtStart} - ${fmtEnd}`;
   }
 
+  /**
+   * Renders the duties for this position.
+   *
+   * @returns
+   *        One paragraph for each responsibility in the role.
+   */
   function renderResponsibilities() {
     return (
       <div className="ZEmploymentRoleDetails-responsibilities">
@@ -48,6 +70,12 @@ export function ZEmploymentRoleDetails({ value }: IZEmploymentRoleDetails) {
     );
   }
 
+  /**
+   * Renders the accomplishments for this position.
+   *
+   * @returns
+   *        A counted list that stays hidden when there are no achievements.
+   */
   function renderAchievements() {
     return (
       <ZHidden on={!achievements?.length}>

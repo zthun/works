@@ -18,6 +18,7 @@ import {
   ZProjectTechnology,
 } from "./project.mjs";
 
+/** Platform labels shown beside the technology icons. */
 export const ZTechnologyDisplayMap: Record<ZProjectTechnology, string> = {
   [ZProjectTechnology.DotNet]: "Microsoft .Net",
   [ZProjectTechnology.Java]: "Java",
@@ -25,6 +26,7 @@ export const ZTechnologyDisplayMap: Record<ZProjectTechnology, string> = {
   [ZProjectTechnology.Other]: "Other",
 };
 
+/** Artifact labels shown beside the project kind icons. */
 export const ZKindDisplayMap: Record<ZProjectKind, string> = {
   [ZProjectKind.Console]: "Console Application",
   [ZProjectKind.Desktop]: "Desktop Application",
@@ -33,8 +35,18 @@ export const ZKindDisplayMap: Record<ZProjectKind, string> = {
   [ZProjectKind.Web]: "Website",
 };
 
+/** Props for a project tile that links to its source. */
 export interface IZProjectTile extends IZComponentValueReadonly<IZProject> {}
 
+/**
+ * Renders a project tile that links to its source.
+ *
+ * @param props -
+ *        The project to display, supplied as `value`.
+ *
+ * @returns
+ *        A tile that opens the project source when activated.
+ */
 export function ZProjectTile({ value }: IZProjectTile) {
   const { _id, kind, description, technology, name, source } = firstDefined(
     ZProjectBuilder.empty(),

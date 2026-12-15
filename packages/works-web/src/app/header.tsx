@@ -9,6 +9,12 @@ import { ZOrientation } from "@zthun/helpful-fn";
 
 import { UrlGithub, UrlLinkedIn } from "./site-map.js";
 
+/**
+ * Links to the GitHub and LinkedIn profiles.
+ *
+ * @returns
+ *        A row of profile links that open in new tabs.
+ */
 export function ZWorksHeader() {
   const { opposite } = useFashionTheme();
   return (

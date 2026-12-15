@@ -1,7 +1,14 @@
 import { type IZCompany, ZCompanyBuilder } from "./company.mjs";
 import { castCompanyId } from "./company-id.mjs";
 
+/** Creates employer profiles for the work history. */
 export class ZCompanyKnown {
+  /**
+   * Creates the employer profile for Microtech Systems, Inc.
+   *
+   * @returns
+   *        A new company record with its ID, name, logo and website.
+   */
   public static microtechSystems(): IZCompany {
     return new ZCompanyBuilder()
       .id(castCompanyId("microtech-systems-inc"))
@@ -11,6 +18,12 @@ export class ZCompanyKnown {
       .build();
   }
 
+  /**
+   * Creates the employer profile for Exterro FTK.
+   *
+   * @returns
+   *        A new company record with its ID, name, logo and website.
+   */
   public static exterroFtk(): IZCompany {
     return new ZCompanyBuilder()
       .id(castCompanyId("exterro-ftk"))
@@ -20,6 +33,12 @@ export class ZCompanyKnown {
       .build();
   }
 
+  /**
+   * Creates the employer profile for Wolters Kluwer.
+   *
+   * @returns
+   *        A new company record with its ID, name, logo and website.
+   */
   public static woltersKluwer(): IZCompany {
     return new ZCompanyBuilder()
       .id(castCompanyId("wolters-kluwer"))
@@ -29,6 +48,12 @@ export class ZCompanyKnown {
       .build();
   }
 
+  /**
+   * Creates the employer profile for Trintech.
+   *
+   * @returns
+   *        A new company record with its ID, name, logo and website.
+   */
   public static trintech(): IZCompany {
     return new ZCompanyBuilder()
       .id(castCompanyId("trintech"))
@@ -38,6 +63,12 @@ export class ZCompanyKnown {
       .build();
   }
 
+  /**
+   * Creates the employer profile for Homecare Homebase.
+   *
+   * @returns
+   *        A new company record with its ID, name, logo and website.
+   */
   public static homecareHomebase(): IZCompany {
     return new ZCompanyBuilder()
       .id(castCompanyId("homecare-homebase"))
@@ -47,6 +78,12 @@ export class ZCompanyKnown {
       .build();
   }
 
+  /**
+   * Creates the employer profile for aPriori.
+   *
+   * @returns
+   *        A new company record with its ID, name, logo and website.
+   */
   public static apriori(): IZCompany {
     return new ZCompanyBuilder()
       .id(castCompanyId("apriori"))
@@ -56,6 +93,12 @@ export class ZCompanyKnown {
       .build();
   }
 
+  /**
+   * Creates the employer profile for GAF Energy.
+   *
+   * @returns
+   *        A new company record with its ID, name, logo and website.
+   */
   public static gafEnergy(): IZCompany {
     return new ZCompanyBuilder()
       .id(castCompanyId("gaf-energy"))

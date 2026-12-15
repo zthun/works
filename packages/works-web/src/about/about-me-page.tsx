@@ -14,6 +14,12 @@ import { ZSizeFixed, ZSizeVaried } from "@zthun/fashion-tailor";
 
 import { UrlLinkedIn, ZRouteAboutMe } from "../app/site-map.js";
 
+/**
+ * Displays the biography, contact information and education.
+ *
+ * @returns
+ *        The profile, contact and education cards.
+ */
 export function ZAboutMePage() {
   const { secondary } = useFashionTheme();
 

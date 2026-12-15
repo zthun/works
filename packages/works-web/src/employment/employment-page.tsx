@@ -5,6 +5,12 @@ import { ZEmployment } from "../app/site-map.js";
 import { ZEmploymentDetails } from "./employment-details.js";
 import { useEmploymentService } from "./employment-service.mjs";
 
+/**
+ * Displays the work history from the active employment service.
+ *
+ * @returns
+ *        A card containing the employment grid.
+ */
 export function ZEmploymentPage() {
   const employment = useEmploymentService();
 

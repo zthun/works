@@ -20,8 +20,18 @@ import {
 } from "./employment.mjs";
 import { ZEmploymentRoleDetails } from "./employment-role-details.js";
 
+/** Props for an employer tile with its positions. */
 export interface IZEmploymentDetails extends IZComponentValueReadonly<IZEmployment> {}
 
+/**
+ * Renders an employer tile with its positions.
+ *
+ * @param props -
+ *        The employment record to display, supplied as `value`.
+ *
+ * @returns
+ *        A tile that opens the employer’s website when activated.
+ */
 export function ZEmploymentDetails({ value }: IZEmploymentDetails) {
   const _value = useMemo(
     () => firstDefined(new ZEmploymentBuilder().build(), value),
