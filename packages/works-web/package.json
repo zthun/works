@@ -43,7 +43,7 @@
     "react-dom": "^19.3.1",
     "rollup-plugin-visualizer": "^7.3.0",
     "typescript": "^6.0.3",
-    "vite": "^8.4.2",
+    "vite": "^8.4.4",
     "vite-tsconfig-paths": "^6.1.1",
     "vitest": "^5.1.2",
     "vitest-mock-extended": "^6.0.1"
