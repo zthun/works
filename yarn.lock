@@ -935,7 +935,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cspell/eslint-plugin@npm:^10.6.0":
+"@cspell/eslint-plugin@npm:^10.7.0":
   version: 10.7.0
   resolution: "@cspell/eslint-plugin@npm:10.7.0"
   dependencies:
@@ -1199,7 +1199,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@eslint-react/eslint-plugin@npm:^5.30.7":
+"@eslint-react/eslint-plugin@npm:^5.30.9":
   version: 5.30.9
   resolution: "@eslint-react/eslint-plugin@npm:5.30.9"
   dependencies:
@@ -1368,7 +1368,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@eslint/json@npm:^2.1.1":
+"@eslint/json@npm:^2.1.2":
   version: 2.1.2
   resolution: "@eslint/json@npm:2.1.2"
   dependencies:
@@ -1433,73 +1433,73 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@html-eslint/core@npm:^0.69.0":
-  version: 0.69.0
-  resolution: "@html-eslint/core@npm:0.69.0"
+"@html-eslint/core@npm:^0.70.0":
+  version: 0.70.0
+  resolution: "@html-eslint/core@npm:0.70.0"
   dependencies:
-    "@html-eslint/types": "npm:^0.69.0"
+    "@html-eslint/types": "npm:^0.70.0"
     html-standard: "npm:^0.0.14"
-  checksum: 10/3950dd235c43198c9426cb350bd026d49dd356ab65f411e8e4b79ce7f692d217a94e6e3a22543790cb034132754cecbca85b6d20756399b1f0dddf181a95785c
+  checksum: 10/7fd1210b1e47a06d233c1d31cbe9469ddc80d53ccfada3a8c70f7280efc956be4bf09ec7d36c01f9f0371ebda7233b4a481afa6f932277dcec920a14b4568a8d
   languageName: node
   linkType: hard
 
-"@html-eslint/eslint-plugin@npm:^0.69.0":
-  version: 0.69.0
-  resolution: "@html-eslint/eslint-plugin@npm:0.69.0"
+"@html-eslint/eslint-plugin@npm:^0.70.0":
+  version: 0.70.0
+  resolution: "@html-eslint/eslint-plugin@npm:0.70.0"
   dependencies:
     "@eslint/plugin-kit": "npm:^0.4.1"
-    "@html-eslint/core": "npm:^0.69.0"
-    "@html-eslint/parser": "npm:^0.69.0"
-    "@html-eslint/template-parser": "npm:^0.69.0"
-    "@html-eslint/template-syntax-parser": "npm:^0.69.0"
-    "@html-eslint/types": "npm:^0.69.0"
+    "@html-eslint/core": "npm:^0.70.0"
+    "@html-eslint/parser": "npm:^0.70.0"
+    "@html-eslint/template-parser": "npm:^0.70.0"
+    "@html-eslint/template-syntax-parser": "npm:^0.70.0"
+    "@html-eslint/types": "npm:^0.70.0"
     "@rviscomi/capo.js": "npm:^2.1.0"
     html-standard: "npm:^0.0.14"
   peerDependencies:
     eslint: ">=8.0.0 || ^10.0.0-0"
-  checksum: 10/38a5c57549e8f23917181bafa86af58c148129a64424daceac1ca88a5c0bcd35323601cac370047a5050ff5c12e7575958a4267e9abd175d6e25c71a255346d2
+  checksum: 10/2a1c837ea222aef5dd2c09fd31cd27acc8086974b67b515eb43e7adb504a49b985709e19522ceb4f7065e33be6cc0f90f041a6da97f86b99b81eba9ca0a08d49
   languageName: node
   linkType: hard
 
-"@html-eslint/parser@npm:^0.69.0":
-  version: 0.69.0
-  resolution: "@html-eslint/parser@npm:0.69.0"
+"@html-eslint/parser@npm:^0.70.0":
+  version: 0.70.0
+  resolution: "@html-eslint/parser@npm:0.70.0"
   dependencies:
-    "@html-eslint/template-syntax-parser": "npm:^0.69.0"
-    "@html-eslint/types": "npm:^0.69.0"
+    "@html-eslint/template-syntax-parser": "npm:^0.70.0"
+    "@html-eslint/types": "npm:^0.70.0"
     css-tree: "npm:^3.1.0"
     es-html-parser: "npm:0.3.2"
-  checksum: 10/21e33c78db8a2d9db6a92d8598f00972b199b031d9a2e7ffbdf0c485d297b15b39d2e75bf3f5bea5e8227a8c1da255d7a1759b0f48a3fe730e8d8311015b6b93
+  checksum: 10/222fc95d00409f2ca55f3c6507c520fd9db99ead49455288e4fce2784448c32b9431873d0ffd1d27f13cf5d0c713e276eda9d84ab55d4c554aacbb05fb0bc67a
   languageName: node
   linkType: hard
 
-"@html-eslint/template-parser@npm:^0.69.0":
-  version: 0.69.0
-  resolution: "@html-eslint/template-parser@npm:0.69.0"
+"@html-eslint/template-parser@npm:^0.70.0":
+  version: 0.70.0
+  resolution: "@html-eslint/template-parser@npm:0.70.0"
   dependencies:
-    "@html-eslint/types": "npm:^0.69.0"
+    "@html-eslint/types": "npm:^0.70.0"
     es-html-parser: "npm:0.3.2"
-  checksum: 10/d984cb864ef9793ec4dc68b14b4c10299d2bed4013c588c7f02325376de6f30322978c4867bd19968ed0a20c30133f25ad69bfe2304abaf59b28e9f3f1f545f4
+  checksum: 10/0848ca1e90411d1ac0d41035a171dfcb57772cab1fbcd9c55ad55d475978205d70eabcaad3c6bb277ca7f179595d19dd23c10bdf8e003eaa3b9828ca47fc5e01
   languageName: node
   linkType: hard
 
-"@html-eslint/template-syntax-parser@npm:^0.69.0":
-  version: 0.69.0
-  resolution: "@html-eslint/template-syntax-parser@npm:0.69.0"
+"@html-eslint/template-syntax-parser@npm:^0.70.0":
+  version: 0.70.0
+  resolution: "@html-eslint/template-syntax-parser@npm:0.70.0"
   dependencies:
-    "@html-eslint/types": "npm:^0.69.0"
-  checksum: 10/b9942d4ccd9bbac6ab80e4e9b175c4c7a8648c29a90ab8a9f6cec10256dd4bcac447d4b7df14472f6b93931d3993759928428701ec440f49c6a4a45ca6315426
+    "@html-eslint/types": "npm:^0.70.0"
+  checksum: 10/9da33f63cd1cec237e7050acb7b50fed79d6bdfcd31c3ab52863744427adcd753b0742e03623f3b7b375914514333f6b4d7e52303f8f602c5859fde2045f4bac
   languageName: node
   linkType: hard
 
-"@html-eslint/types@npm:^0.69.0":
-  version: 0.69.0
-  resolution: "@html-eslint/types@npm:0.69.0"
+"@html-eslint/types@npm:^0.70.0":
+  version: 0.70.0
+  resolution: "@html-eslint/types@npm:0.70.0"
   dependencies:
     "@types/css-tree": "npm:^2.3.11"
     "@types/estree": "npm:^1.0.6"
     es-html-parser: "npm:0.3.2"
-  checksum: 10/b45cbbe270c4879bd81c53efa484e1e74ec68589dc12d002956b29cb08bb446e2f78d91b500dfe8b6504c7f3358c9e7e6e7ab77c07d47e772c2909ae6d809605
+  checksum: 10/6a7c7a0c1aabb325c333bfc1d6643c72acdf9269c6d52311915f00b036187e166554741643554cf087c4c68a5f8e14fb154aeed52ddaea3cd15499844298f36b
   languageName: node
   linkType: hard
 
@@ -2704,7 +2704,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@swc/core@npm:^1.15.46, @swc/core@npm:^1.16.22":
+"@swc/core@npm:^1.15.46, @swc/core@npm:^1.16.31":
   version: 1.16.31
   resolution: "@swc/core@npm:1.16.31"
   dependencies:
@@ -2808,7 +2808,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@testing-library/user-event@npm:^14.6.13":
+"@testing-library/user-event@npm:^14.6.15":
   version: 14.6.15
   resolution: "@testing-library/user-event@npm:14.6.15"
   peerDependencies:
@@ -3472,66 +3472,66 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@zthun/cirque-du-dom@npm:^7.2.17":
-  version: 7.2.17
-  resolution: "@zthun/cirque-du-dom@npm:7.2.17"
+"@zthun/cirque-du-dom@npm:^7.2.18":
+  version: 7.2.18
+  resolution: "@zthun/cirque-du-dom@npm:7.2.18"
   dependencies:
     "@testing-library/dom": "npm:^10.4.2"
-    "@testing-library/user-event": "npm:^14.6.13"
-    "@zthun/cirque": "npm:^7.2.17"
+    "@testing-library/user-event": "npm:^14.6.15"
+    "@zthun/cirque": "npm:^7.2.18"
     lodash-es: "npm:^4.18.1"
-  checksum: 10/2418dad4df92c0dba0809f88bf4e1fb0315dbb6f11bc7d66ef6efa5a349743d069a40337c0027d39cb7ec91d4687073936b588e155c2d798edfc096e9494a285
+  checksum: 10/116e22978a41f1ba9b3aaa13e11fe66f494e9bdd50c3c67fc751684796f35871c501a8cd99fe7255f99c1e73d11bbf50576543a309d3dd918d2f9ea8be969103
   languageName: node
   linkType: hard
 
-"@zthun/cirque-du-react@npm:^7.2.17":
-  version: 7.2.17
-  resolution: "@zthun/cirque-du-react@npm:7.2.17"
+"@zthun/cirque-du-react@npm:^7.2.18":
+  version: 7.2.18
+  resolution: "@zthun/cirque-du-react@npm:7.2.18"
   dependencies:
     "@testing-library/dom": "npm:^10.4.2"
     "@testing-library/react": "npm:^16.3.3"
-    "@zthun/cirque": "npm:^7.2.17"
-    "@zthun/cirque-du-dom": "npm:^7.2.17"
+    "@zthun/cirque": "npm:^7.2.18"
+    "@zthun/cirque-du-dom": "npm:^7.2.18"
   peerDependencies:
     react: ">=18.2.0 <20.0.0"
     react-dom: ">=18.2.0 <20.0.0"
-  checksum: 10/d7c1ed4244ba2f4337bb8f5d4e9c237a38f828c4b58aa67cf387cb7fdb60dc6503ea3e61877e4c2e7b90583bd2e6b5aba25c1629b8927159c64e772b7125312e
+  checksum: 10/c055c50f958bfcc765abea2dc5ab675b02d4ace2e99eb3227a552f36788824acdba7f5339c425a520833552e5d48af68527c84e93a873c5b7b5aa51e613e0127
   languageName: node
   linkType: hard
 
-"@zthun/cirque-du-selenium@npm:^7.2.17":
-  version: 7.2.17
-  resolution: "@zthun/cirque-du-selenium@npm:7.2.17"
+"@zthun/cirque-du-selenium@npm:^7.2.18":
+  version: 7.2.18
+  resolution: "@zthun/cirque-du-selenium@npm:7.2.18"
   dependencies:
-    "@zthun/cirque": "npm:^7.2.17"
+    "@zthun/cirque": "npm:^7.2.18"
     lodash-es: "npm:^4.18.1"
-    selenium-webdriver: "npm:^4.54.0"
-  checksum: 10/f885bbaa170842834356645e04b0ad10508536293b9f1e808e79c2f356594334f2740b234187576116ce49afd666347467917ca11754495bbaf8303e53f2e194
+    selenium-webdriver: "npm:^4.55.0"
+  checksum: 10/a111e3c8093afe7e7e3d04f10a759e5a440127654ba22ae5a2385cf9e92dcef4bd6cb8a2667d1e4c7c34b7e0be227a45897f31421e5c79c2d4242ca3bcab4c1d
   languageName: node
   linkType: hard
 
-"@zthun/cirque@npm:^7.2.17":
-  version: 7.2.17
-  resolution: "@zthun/cirque@npm:7.2.17"
-  checksum: 10/f42c7575a13ce2f237179fdf094ebcd48f4a024d6e972baed00988d85632dadcb626169f22cda192d07fe80184b1a1d7875a88d30807834d4e3e5436e896677f
+"@zthun/cirque@npm:^7.2.18":
+  version: 7.2.18
+  resolution: "@zthun/cirque@npm:7.2.18"
+  checksum: 10/5b83450d4ed767315e071d1f63bd25d7124b03db4f4e93a1639820ded9e9055325e5522a92cbf2cf6d02713c767daee348591ef5611cda8c834349d9b3832e8d
   languageName: node
   linkType: hard
 
-"@zthun/fashion-boutique@npm:^15.2.2":
-  version: 15.2.2
-  resolution: "@zthun/fashion-boutique@npm:15.2.2"
+"@zthun/fashion-boutique@npm:^15.2.3":
+  version: 15.2.3
+  resolution: "@zthun/fashion-boutique@npm:15.2.3"
   dependencies:
     "@emotion/css": "npm:^11.13.5"
     "@emotion/serialize": "npm:^1.3.3"
     "@emotion/sheet": "npm:^1.4.0"
-    "@zthun/cirque": "npm:^7.2.17"
-    "@zthun/fashion-tailor": "npm:^15.2.2"
-    "@zthun/fashion-theme": "npm:^15.2.2"
-    "@zthun/helpful-fn": "npm:^11.1.0"
-    "@zthun/helpful-query": "npm:^11.1.0"
-    "@zthun/helpful-react": "npm:^11.1.0"
-    "@zthun/webigail-http": "npm:^5.2.0"
-    "@zthun/webigail-url": "npm:^5.2.0"
+    "@zthun/cirque": "npm:^7.2.18"
+    "@zthun/fashion-tailor": "npm:^15.2.3"
+    "@zthun/fashion-theme": "npm:^15.2.3"
+    "@zthun/helpful-fn": "npm:^11.3.1"
+    "@zthun/helpful-query": "npm:^11.3.1"
+    "@zthun/helpful-react": "npm:^11.3.1"
+    "@zthun/webigail-http": "npm:^5.2.1"
+    "@zthun/webigail-url": "npm:^5.2.1"
     csstype: "npm:^3.2.4"
     history: "npm:^5.3.0"
     lodash-es: "npm:^4.18.1"
@@ -3540,67 +3540,67 @@ __metadata:
   peerDependencies:
     react: ^19
     react-dom: ^19
-  checksum: 10/18588d8e58614d6555e50d606a0bafb7a07e42b9159a25a03cbf0ebb7e0adaef8ad47b4f0bf18576798242937c2370055b98292c08eb59699330fc311a7ea48f
+  checksum: 10/b3fb821a71aaf8286f80df0c0ed247b190fd83ff2de1550e19c37bfe517cdb6b23843087eee82d85f921da50823c1add8eab74f83f101674521d6c7bc6b2afb5
   languageName: node
   linkType: hard
 
-"@zthun/fashion-tailor@npm:^15.2.2":
-  version: 15.2.2
-  resolution: "@zthun/fashion-tailor@npm:15.2.2"
+"@zthun/fashion-tailor@npm:^15.2.3":
+  version: 15.2.3
+  resolution: "@zthun/fashion-tailor@npm:15.2.3"
   dependencies:
-    "@zthun/helpful-fn": "npm:^11.1.0"
+    "@zthun/helpful-fn": "npm:^11.3.1"
     lodash-es: "npm:^4.18.1"
-  checksum: 10/5e82528369ebbef1eeed319733b92f998a8e35cdb4f2091798017e5adea9fef4cdfcf8478153f11502eeed3e522965b8e5e36322faa641f808834c012133d135
+  checksum: 10/a848dc7e050f7f4e0449ff8d6f7a9b8fe9c775d896997d7951624aacd2110bb323cef94490d6619d2edd6657525ea8cbfca90568d686a8a8f2918ae8c477a241
   languageName: node
   linkType: hard
 
-"@zthun/fashion-theme-dark@npm:^15.2.2":
-  version: 15.2.2
-  resolution: "@zthun/fashion-theme-dark@npm:15.2.2"
+"@zthun/fashion-theme-dark@npm:^15.2.3":
+  version: 15.2.3
+  resolution: "@zthun/fashion-theme-dark@npm:15.2.3"
   dependencies:
-    "@zthun/fashion-theme": "npm:^15.2.2"
-  checksum: 10/88d5d41c3e9e2e3cbdf92f22d64891a06f91bc6138ed1ff33c0cbf2e453018f449e20f62dd32e74d3e28bc350fe1bf3343333d445b2a3d9a296af34c03a465e6
+    "@zthun/fashion-theme": "npm:^15.2.3"
+  checksum: 10/2e9be6cf9022b7dc7510a093251ce772114a18fcf1ed7d0b9b6cb4ab2686d66fa2e8335ed24dedac35d821a80fa6abd77a5788ff42099d2e8f3a62cc086fd0a0
   languageName: node
   linkType: hard
 
-"@zthun/fashion-theme@npm:^15.2.2":
-  version: 15.2.2
-  resolution: "@zthun/fashion-theme@npm:15.2.2"
+"@zthun/fashion-theme@npm:^15.2.3":
+  version: 15.2.3
+  resolution: "@zthun/fashion-theme@npm:15.2.3"
   dependencies:
-    "@zthun/helpful-fn": "npm:^11.1.0"
+    "@zthun/helpful-fn": "npm:^11.3.1"
     csstype: "npm:^3.2.4"
     lodash-es: "npm:^4.18.1"
-  checksum: 10/0e5e14356feed00a1a158d5f3fceeb8a6de2aa08b9e09d14e890aa92d4dc44b05bf09187d655c636eac929dea6f65a5cdc0b7a73d9fd8ef5be9cdcd770cacf15
+  checksum: 10/6925fbb6f49bae698b669ba456a32ab4ea16a35946839c530f418ff0ac93b5c027a7dd771e7efa15b8620193cb023db4339b728dfd5c3fe5c641c86f97c7a71c
   languageName: node
   linkType: hard
 
-"@zthun/helpful-fn@npm:^11.0.1, @zthun/helpful-fn@npm:^11.1.0, @zthun/helpful-fn@npm:^11.3.0":
-  version: 11.3.0
-  resolution: "@zthun/helpful-fn@npm:11.3.0"
+"@zthun/helpful-fn@npm:^11.3.1":
+  version: 11.3.1
+  resolution: "@zthun/helpful-fn@npm:11.3.1"
   dependencies:
     "@date-fns/tz": "npm:^1.5.0"
     date-fns: "npm:^4.4.0"
     uuid: "npm:^14.0.3"
-  checksum: 10/0bf4a6015187c965e3455babe15c8f08a8cd441d387e668af7d8c2e2762d79921765460d7975f168976b86e260a78b193812a462cfc23fbbb11857763c62ebf9
+  checksum: 10/f62272636da06fd456f77ffa2789d13f7b8ee61c349261e5c57614e3cc52a0ab6b0d5a4d341f37be76cff0098b5faa433099ff850d78ee1d79204ab5c94bf946
   languageName: node
   linkType: hard
 
-"@zthun/helpful-query@npm:^11.1.0, @zthun/helpful-query@npm:^11.3.0":
-  version: 11.3.0
-  resolution: "@zthun/helpful-query@npm:11.3.0"
+"@zthun/helpful-query@npm:^11.3.1":
+  version: 11.3.1
+  resolution: "@zthun/helpful-query@npm:11.3.1"
   dependencies:
-    "@zthun/helpful-fn": "npm:^11.3.0"
+    "@zthun/helpful-fn": "npm:^11.3.1"
     lodash-es: "npm:^4.18.1"
-  checksum: 10/c63fca9a32ca4972beb8bc59355f2992810fb1740de1c7c8b7487a4f473f2f0d812c85e5c442787bad62ed50a2e2f694896752eb647c74bfce2dd70a16f8bde5
+  checksum: 10/b47aa24e283ac5811ecce2d17c485e52aa5d5420d450a1e5630a09f6bc94e77239ea8fa2fe50e154283d8af70a36ff9df99c9157307bc6f4defa800473a6d7e5
   languageName: node
   linkType: hard
 
-"@zthun/helpful-react@npm:^11.1.0, @zthun/helpful-react@npm:^11.3.0":
-  version: 11.3.0
-  resolution: "@zthun/helpful-react@npm:11.3.0"
+"@zthun/helpful-react@npm:^11.3.1":
+  version: 11.3.1
+  resolution: "@zthun/helpful-react@npm:11.3.1"
   dependencies:
-    "@zthun/helpful-fn": "npm:^11.3.0"
-    "@zthun/helpful-query": "npm:^11.3.0"
+    "@zthun/helpful-fn": "npm:^11.3.1"
+    "@zthun/helpful-query": "npm:^11.3.1"
     lodash-es: "npm:^4.18.1"
     rxjs: "npm:^7.8.2"
   peerDependencies:
@@ -3610,40 +3610,40 @@ __metadata:
   peerDependenciesMeta:
     rxjs:
       optional: true
-  checksum: 10/e14adea286442deb2d688407d2a68713f9bb37c6a14c89a6c1d4e353736b9a4b127ebf56dc23350b604048cafc724299591a9b6c01997a1c9e1d117ecdcb917f
+  checksum: 10/287cf21300c1efef68f377c1c6874c9a3a9dce49de4bf2fce2b674f18fef8e46d4f3dc897802c98de2c2739d64ce33c9bb7c43b214f1fd4fa45a05a1437843d2
   languageName: node
   linkType: hard
 
-"@zthun/helpful-reflection@npm:^11.3.0":
-  version: 11.3.0
-  resolution: "@zthun/helpful-reflection@npm:11.3.0"
+"@zthun/helpful-reflection@npm:^11.3.1":
+  version: 11.3.1
+  resolution: "@zthun/helpful-reflection@npm:11.3.1"
   dependencies:
-    "@zthun/helpful-fn": "npm:^11.3.0"
+    "@zthun/helpful-fn": "npm:^11.3.1"
     reflect-metadata: "npm:^0.2.2"
-  checksum: 10/a614696461f79ca890ed7d038bb3ea5563601dbfcaf56d92f37e9b99c28de6a6bffebb812f4e8e014a5cd71dffc139ed2bd9c87c9c4bd24873b61a1d93fdd16f
+  checksum: 10/e181cb3c2047cb0e2e077a1fea7197fac6f8b4e3617542ef6c2a181a52c2d805e4b3c0cfcea42f855140588815b0f1fedbe829bccf76ceb333d815d3b32230b4
   languageName: node
   linkType: hard
 
-"@zthun/janitor-eslint-config@npm:^21.2.9":
-  version: 21.2.9
-  resolution: "@zthun/janitor-eslint-config@npm:21.2.9"
+"@zthun/janitor-eslint-config@npm:^21.2.10":
+  version: 21.2.10
+  resolution: "@zthun/janitor-eslint-config@npm:21.2.10"
   dependencies:
-    "@cspell/eslint-plugin": "npm:^10.6.0"
-    "@eslint-react/eslint-plugin": "npm:^5.30.7"
+    "@cspell/eslint-plugin": "npm:^10.7.0"
+    "@eslint-react/eslint-plugin": "npm:^5.30.9"
     "@eslint/css": "npm:^2.0.1"
     "@eslint/js": "npm:^10.0.1"
-    "@eslint/json": "npm:^2.1.1"
+    "@eslint/json": "npm:^2.1.2"
     "@eslint/markdown": "npm:^9.0.0"
-    "@html-eslint/eslint-plugin": "npm:^0.69.0"
+    "@html-eslint/eslint-plugin": "npm:^0.70.0"
     "@vitest/eslint-plugin": "npm:^1.6.28"
-    eslint-config-prettier: "npm:^10.1.9"
-    eslint-plugin-import-x: "npm:^4.18.1"
+    eslint-config-prettier: "npm:^10.2.0"
+    eslint-plugin-import-x: "npm:^4.20.2"
     eslint-plugin-prettier: "npm:^5.5.7"
     eslint-plugin-simple-import-sort: "npm:^14.0.0"
     eslint-plugin-unused-imports: "npm:^4.4.1"
     eslint-plugin-yml: "npm:^3.10.1"
-    globals: "npm:^17.14.0"
-    typescript-eslint: "npm:^8.74.0"
+    globals: "npm:^17.15.0"
+    typescript-eslint: "npm:^8.76.0"
   peerDependencies:
     eslint: ^10
     prettier: ">=3"
@@ -3656,7 +3656,7 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: 10/d7da3f3c5449d81091e44a734334d97933ffc63d2981a058263ad501d08f56d9016c4c14bc3527bd947697a3f768e9d604061d5643ce07076fba229717a9053c
+  checksum: 10/fa61fe133bb7ed6675a21c341f19b931edd449f776d9770a68ddfa751e3b8f9e38a97bec48e77a1447c385eb81775724562b076e4703821b48a47e9376608dcc
   languageName: node
   linkType: hard
 
@@ -3669,17 +3669,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@zthun/janitor-vite@npm:^21.2.9":
-  version: 21.2.9
-  resolution: "@zthun/janitor-vite@npm:21.2.9"
+"@zthun/janitor-vite@npm:^21.2.10":
+  version: 21.2.10
+  resolution: "@zthun/janitor-vite@npm:21.2.10"
   dependencies:
-    "@swc/core": "npm:^1.16.22"
+    "@swc/core": "npm:^1.16.31"
     "@vitejs/plugin-react-swc": "npm:^4.3.3"
     happy-dom: "npm:^21.0.4"
     lodash-es: "npm:^4.18.1"
     unplugin-dts: "npm:^1.1.2"
     unplugin-swc: "npm:^2.0.0"
-    vite: "npm:^8.4.0"
+    vite: "npm:^8.4.4"
     vitest: "npm:^5.1.2"
   peerDependencies:
     happy-dom: ">=20 <22"
@@ -3688,29 +3688,29 @@ __metadata:
   peerDependenciesMeta:
     happy-dom:
       optional: true
-  checksum: 10/0ae7e9b90a4a4039d35828fc5e93bac7b79540721f8ca6b18ce6bab0d03d0efd85f8ab1c6d2861f6bf384205d8a4ab4e0213a809f499287590d86253291c4005
+  checksum: 10/408058823d9fe49935bd17f269ba4a93991f89a32d5524ca422ff9c51bd78e8dd94d2936911f1e6e432e2f28a298c9e364ba9b516d8cb5294e962948613b9184
   languageName: node
   linkType: hard
 
-"@zthun/webigail-http@npm:^5.2.0":
-  version: 5.2.0
-  resolution: "@zthun/webigail-http@npm:5.2.0"
+"@zthun/webigail-http@npm:^5.2.1":
+  version: 5.2.1
+  resolution: "@zthun/webigail-http@npm:5.2.1"
   dependencies:
-    "@zthun/helpful-fn": "npm:^11.0.1"
-    "@zthun/webigail-url": "npm:^5.2.0"
+    "@zthun/helpful-fn": "npm:^11.3.1"
+    "@zthun/webigail-url": "npm:^5.2.1"
     cross-fetch: "npm:^4.1.0"
     lodash-es: "npm:^4.18.1"
-  checksum: 10/5557514a04864a272413ee5f6b7c1d648fea49d5220ba6077a885cb800107274493003554e36f652ee2e00e7933ba8b83fbdcf80cedc3fa4d89b6b40a218cbad
+  checksum: 10/ba19c50c943e6f224aff0e2ba5464f0eed6bfca9411651c954f4028707c9d6e21e4a1513e2bf548c6f2f42340e95b31eb39f7aeb7eba53a2dd2b732128bb58ff
   languageName: node
   linkType: hard
 
-"@zthun/webigail-url@npm:^5.2.0":
-  version: 5.2.0
-  resolution: "@zthun/webigail-url@npm:5.2.0"
+"@zthun/webigail-url@npm:^5.2.1":
+  version: 5.2.1
+  resolution: "@zthun/webigail-url@npm:5.2.1"
   dependencies:
     lodash-es: "npm:^4.18.1"
     url-parse: "npm:^1.5.10"
-  checksum: 10/cde440a4b894814cd0750863f2ef444929836cc932809e80ee13a6505d1f7dc4a7a16a38986008666fbd30e946498bf32b44795275abf635369dc23a8f2d2fb7
+  checksum: 10/c78624182b25ba67f4114dee9c73240b51f7c7b8f59cd0ea874f0060b65ec458f3a7ee8eb2ae29557c302f2660aa89e3f734dafc917cea392f26741eaca54088
   languageName: node
   linkType: hard
 
@@ -3719,21 +3719,21 @@ __metadata:
   resolution: "@zthun/works-web@workspace:packages/works-web"
   dependencies:
     "@emotion/css": "npm:^11.13.5"
-    "@zthun/cirque": "npm:^7.2.17"
-    "@zthun/cirque-du-react": "npm:^7.2.17"
-    "@zthun/cirque-du-selenium": "npm:^7.2.17"
-    "@zthun/fashion-boutique": "npm:^15.2.2"
-    "@zthun/fashion-tailor": "npm:^15.2.2"
-    "@zthun/fashion-theme": "npm:^15.2.2"
-    "@zthun/fashion-theme-dark": "npm:^15.2.2"
-    "@zthun/helpful-fn": "npm:^11.3.0"
-    "@zthun/helpful-query": "npm:^11.3.0"
-    "@zthun/helpful-react": "npm:^11.3.0"
-    "@zthun/helpful-reflection": "npm:^11.3.0"
+    "@zthun/cirque": "npm:^7.2.18"
+    "@zthun/cirque-du-react": "npm:^7.2.18"
+    "@zthun/cirque-du-selenium": "npm:^7.2.18"
+    "@zthun/fashion-boutique": "npm:^15.2.3"
+    "@zthun/fashion-tailor": "npm:^15.2.3"
+    "@zthun/fashion-theme": "npm:^15.2.3"
+    "@zthun/fashion-theme-dark": "npm:^15.2.3"
+    "@zthun/helpful-fn": "npm:^11.3.1"
+    "@zthun/helpful-query": "npm:^11.3.1"
+    "@zthun/helpful-react": "npm:^11.3.1"
+    "@zthun/helpful-reflection": "npm:^11.3.1"
     "@zthun/janitor-ts-config": "npm:^21.2.8"
-    "@zthun/janitor-vite": "npm:^21.2.9"
-    "@zthun/webigail-http": "npm:^5.2.0"
-    "@zthun/webigail-url": "npm:^5.2.0"
+    "@zthun/janitor-vite": "npm:^21.2.10"
+    "@zthun/webigail-http": "npm:^5.2.1"
+    "@zthun/webigail-url": "npm:^5.2.1"
     lodash-es: "npm:^4.18.1"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
@@ -3757,9 +3757,9 @@ __metadata:
     "@types/react": "npm:^19.3.4"
     "@types/react-dom": "npm:^19.3.0"
     "@vitest/coverage-v8": "npm:^5.1.2"
-    "@zthun/janitor-eslint-config": "npm:^21.2.9"
+    "@zthun/janitor-eslint-config": "npm:^21.2.10"
     "@zthun/janitor-ts-config": "npm:^21.2.8"
-    "@zthun/janitor-vite": "npm:^21.2.9"
+    "@zthun/janitor-vite": "npm:^21.2.10"
     eslint: "npm:^10.17.0"
     happy-dom: "npm:^21.0.4"
     husky: "npm:^9.1.7"
@@ -4879,7 +4879,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-config-prettier@npm:^10.1.9":
+"eslint-config-prettier@npm:^10.2.0":
   version: 10.2.0
   resolution: "eslint-config-prettier@npm:10.2.0"
   peerDependencies:
@@ -4908,7 +4908,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-import-x@npm:^4.18.1":
+"eslint-plugin-import-x@npm:^4.20.2":
   version: 4.20.2
   resolution: "eslint-plugin-import-x@npm:4.20.2"
   dependencies:
@@ -5671,7 +5671,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"globals@npm:^17.14.0":
+"globals@npm:^17.15.0":
   version: 17.15.0
   resolution: "globals@npm:17.15.0"
   checksum: 10/0051f5dfa091565380670fe3654eb062cc98b2db78855587d92489c9693d4b71fab107d26bee3951fffa65551d6afccfe16f8e66cd2859f05d813840c1dfbc07
@@ -8699,7 +8699,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"selenium-webdriver@npm:^4.54.0":
+"selenium-webdriver@npm:^4.55.0":
   version: 4.55.0
   resolution: "selenium-webdriver@npm:4.55.0"
   dependencies:
@@ -9220,7 +9220,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typescript-eslint@npm:^8.74.0":
+"typescript-eslint@npm:^8.76.0":
   version: 8.76.0
   resolution: "typescript-eslint@npm:8.76.0"
   dependencies:
@@ -9610,7 +9610,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:^8.4.0, vite@npm:^8.4.4":
+"vite@npm:^8.4.4":
   version: 8.4.4
   resolution: "vite@npm:8.4.4"
   dependencies:
