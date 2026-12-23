@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [8.0.5](https://github.com/zthun/works/compare/v8.0.4...v8.0.5) (2026-12-23)
+
+**Note:** Version bump only for package @zthun/works-web
+
 ## [8.0.4](https://github.com/zthun/works/compare/v8.0.3...v8.0.4) (2026-12-17)
 
 **Note:** Version bump only for package @zthun/works-web
