@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [8.0.6](https://github.com/zthun/works/compare/v8.0.5...v8.0.6) (2026-12-27)
+
+### Bug Fixes
+
+- roles should be in descending order ([9c91548](https://github.com/zthun/works/commit/9c91548089b3cf524dd4c00fcb6819cee745a5d6))
+
 ## [8.0.5](https://github.com/zthun/works/compare/v8.0.4...v8.0.5) (2026-12-23)
 
 **Note:** Version bump only for package @zthun/works-web
