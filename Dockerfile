@@ -23,10 +23,5 @@ RUN git config --global credential.helper store && \
     git config --global user.email "circle-ci@zthunworks.com"
 RUN --mount=type=secret,id=GIT_CREDENTIALS,dst=/root/.git-credentials,required=true \
     --mount=type=secret,id=NPM_ID_TOKEN,env=NPM_ID_TOKEN,required=true \
+    --mount=type=secret,id=GH_TOKEN,env=GH_TOKEN,required=true \
     CIRCLECI=true yarn release
-
-FROM node:lts-alpine AS works-web-install
-RUN npm install -g @zthun/works-web
-
-FROM nginx:mainline-alpine AS works-web
-COPY --from=works-web-install /usr/local/lib/node_modules/@zthun/works-web/dist/. /usr/share/nginx/html/

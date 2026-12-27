@@ -281,41 +281,6 @@ export class ZEmploymentKnown {
       .remote()
       .roles([
         new ZRoleBuilder()
-          .id("apriori-senior-software-engineer")
-          .title("Senior Software Engineer")
-          .start("2021-07-01")
-          .end("2023-02-01")
-          .responsibility(
-            "Joined to launch Customer Admin using React, TypeScript, " +
-              "Java, Spring Boot, PostgreSQL, MongoDB, and Redis.",
-          )
-          .responsibility("Contributed internal tools and scripts in Python.")
-          .achievement(
-            "Delivered the first major version of Customer Admin on time " +
-              "across the frontend, backend, and tooling.",
-          )
-          .achievement(
-            "Cut frontend codebase bloat by 50% and simplified its " +
-              "component structure.",
-          )
-          .achievement(
-            "Raised frontend test coverage from 4% to 95% using Jest.",
-          )
-          .achievement(
-            "Delivered a second production application with the updated " +
-              "stack in three sprints.",
-          )
-          .skill(ZSkillKnown.react()._id)
-          .skill(ZSkillKnown.typescript()._id)
-          .skill(ZSkillKnown.java()._id)
-          .skill(ZSkillKnown.spring()._id)
-          .skill(ZSkillKnown.postgreSql()._id)
-          .skill(ZSkillKnown.mongoDb()._id)
-          .skill(ZSkillKnown.redis()._id)
-          .skill(ZSkillKnown.python()._id)
-          .skill(ZSkillKnown.jest()._id)
-          .build(),
-        new ZRoleBuilder()
           .id("apriori-principal-software-engineer")
           .title("Principal Software Engineer")
           .start("2023-02-01")
@@ -353,6 +318,41 @@ export class ZEmploymentKnown {
           .skill(ZSkillKnown.redis()._id)
           .skill(ZSkillKnown.aws()._id)
           .skill(ZSkillKnown.eventDrivenArchitecture()._id)
+          .build(),
+        new ZRoleBuilder()
+          .id("apriori-senior-software-engineer")
+          .title("Senior Software Engineer")
+          .start("2021-07-01")
+          .end("2023-02-01")
+          .responsibility(
+            "Joined to launch Customer Admin using React, TypeScript, " +
+              "Java, Spring Boot, PostgreSQL, MongoDB, and Redis.",
+          )
+          .responsibility("Contributed internal tools and scripts in Python.")
+          .achievement(
+            "Delivered the first major version of Customer Admin on time " +
+              "across the frontend, backend, and tooling.",
+          )
+          .achievement(
+            "Cut frontend codebase bloat by 50% and simplified its " +
+              "component structure.",
+          )
+          .achievement(
+            "Raised frontend test coverage from 4% to 95% using Jest.",
+          )
+          .achievement(
+            "Delivered a second production application with the updated " +
+              "stack in three sprints.",
+          )
+          .skill(ZSkillKnown.react()._id)
+          .skill(ZSkillKnown.typescript()._id)
+          .skill(ZSkillKnown.java()._id)
+          .skill(ZSkillKnown.spring()._id)
+          .skill(ZSkillKnown.postgreSql()._id)
+          .skill(ZSkillKnown.mongoDb()._id)
+          .skill(ZSkillKnown.redis()._id)
+          .skill(ZSkillKnown.python()._id)
+          .skill(ZSkillKnown.jest()._id)
           .build(),
       ])
       .build();
