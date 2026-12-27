@@ -11,7 +11,8 @@
   "scripts": {
     "build": "vite build",
     "preview": "vite preview",
-    "debug": "vite"
+    "debug": "vite",
+    "sync": "janitor sync-docker-to-npm @zthun/works-web"
   },
   "author": {
     "name": "Anthony Bonta"
@@ -36,6 +37,7 @@
     "@zthun/helpful-query": "^11.3.2",
     "@zthun/helpful-react": "^11.3.2",
     "@zthun/helpful-reflection": "^11.3.2",
+    "@zthun/janitor-cli": "^21.4.1",
     "@zthun/janitor-ts-config": "^21.2.8",
     "@zthun/janitor-vite": "^21.2.10",
     "@zthun/webigail-http": "^5.2.2",
