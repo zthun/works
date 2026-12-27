@@ -3607,22 +3607,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@zthun/janitor-cli@npm:^21.4.1":
-  version: 21.4.1
-  resolution: "@zthun/janitor-cli@npm:21.4.1"
+"@zthun/janitor-cli@npm:^21.4.3":
+  version: 21.4.3
+  resolution: "@zthun/janitor-cli@npm:21.4.3"
   dependencies:
     commander: "npm:^15.1.0"
     lodash-es: "npm:^4.18.1"
     ms: "npm:^2.1.3"
   bin:
     janitor: dist/main.js
-  checksum: 10c0/e92b0e15839a05084f19a99c9a618059c6a822f4702276274329dad0d39b34bdb75d6143516a86293294c9cddaa32142620f7f9fe8719db0c2c00a9de7e5c834
+  checksum: 10c0/44a8df15e6a8d71666ea7be18c02046626630927ad89fe5c33c9dd0d99a9c290762c1146ac6d1788fdce26c0f2975efdb09e9c5c52d01f2a625524b184261ca0
   languageName: node
   linkType: hard
 
-"@zthun/janitor-eslint-config@npm:^21.4.0":
-  version: 21.4.0
-  resolution: "@zthun/janitor-eslint-config@npm:21.4.0"
+"@zthun/janitor-eslint-config@npm:^21.4.2":
+  version: 21.4.2
+  resolution: "@zthun/janitor-eslint-config@npm:21.4.2"
   dependencies:
     "@cspell/eslint-plugin": "npm:^10.7.0"
     "@eslint-react/eslint-plugin": "npm:^5.30.10"
@@ -3652,7 +3652,7 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: 10c0/19534ff3072e593f5c8058a62251252fbfeb22bcd275fc8b114744c5f175ff88e7da8b081b77789f63415c3c078c093e69bf18d80594069006124533591995a5
+  checksum: 10c0/ce569b49c989b004d4d6d06cc13f899785e5cccebe259443f4c7b497c047b556d318d35e6f53bc7343b8e56b2296de8a2a90addb650bb7ef0c241108c77f7136
   languageName: node
   linkType: hard
 
@@ -3665,9 +3665,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@zthun/janitor-vite@npm:^21.3.3":
-  version: 21.3.3
-  resolution: "@zthun/janitor-vite@npm:21.3.3"
+"@zthun/janitor-vite@npm:^21.4.2":
+  version: 21.4.2
+  resolution: "@zthun/janitor-vite@npm:21.4.2"
   dependencies:
     "@swc/core": "npm:^1.16.32"
     "@vitejs/plugin-react-swc": "npm:^4.3.3"
@@ -3684,7 +3684,7 @@ __metadata:
   peerDependenciesMeta:
     happy-dom:
       optional: true
-  checksum: 10c0/447a3e953e74f8144dfad1a6d8eef507aead005f753934ee201596940c747aa3392ea32301e701e48f365126eaa328978205c8a98832ec95ffb219f8acdff157
+  checksum: 10c0/41cb3ebed6a0c435209cbf3431cb133b4dd16d874cb8cf7461468119f8f45d02ee6edc5413e06d7053300d215f6809ddf2e9183b4fbaf205cca3abb2d6b7c076
   languageName: node
   linkType: hard
 
@@ -3726,9 +3726,9 @@ __metadata:
     "@zthun/helpful-query": "npm:^11.3.4"
     "@zthun/helpful-react": "npm:^11.3.4"
     "@zthun/helpful-reflection": "npm:^11.3.4"
-    "@zthun/janitor-cli": "npm:^21.4.1"
+    "@zthun/janitor-cli": "npm:^21.4.3"
     "@zthun/janitor-ts-config": "npm:^21.3.3"
-    "@zthun/janitor-vite": "npm:^21.3.3"
+    "@zthun/janitor-vite": "npm:^21.4.2"
     "@zthun/webigail-http": "npm:^5.2.4"
     "@zthun/webigail-url": "npm:^5.2.4"
     lodash-es: "npm:^4.18.1"
@@ -3754,9 +3754,9 @@ __metadata:
     "@types/react": "npm:^19.3.4"
     "@types/react-dom": "npm:^19.3.0"
     "@vitest/coverage-v8": "npm:^5.1.2"
-    "@zthun/janitor-eslint-config": "npm:^21.4.0"
+    "@zthun/janitor-eslint-config": "npm:^21.4.2"
     "@zthun/janitor-ts-config": "npm:^21.3.3"
-    "@zthun/janitor-vite": "npm:^21.3.3"
+    "@zthun/janitor-vite": "npm:^21.4.2"
     eslint: "npm:^10.17.0"
     happy-dom: "npm:^21.0.4"
     husky: "npm:^9.1.7"
